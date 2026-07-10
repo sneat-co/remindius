@@ -1,0 +1,64 @@
+name: Provision Cloudflare zone (remindius.app)
+
+# One-time / idempotent: ensure remindius.app exists as a zone in the Sneat
+# Cloudflare account, using the same org-level auth as the deploy workflow
+# (CLOUDFLARE_API_TOKEN org secret + CLOUDFLARE_ACCOUNT_ID org variable).
+#
+# Prints the Cloudflare-assigned nameservers + activation status to the job
+# summary, so the registrar (NameCheap) nameservers can be repointed to them.
+# Once the zone is Active, the "Deploy landings + app (Cloudflare)" workflow can
+# attach the apex custom domain to the `remindius` worker.
+
+on:
+  workflow_dispatch:
+
+jobs:
+  provision:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ensure zone exists and report nameservers
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          ZONE: remindius.app
+        run: |
+          set -euo pipefail
+          api() { curl -s -H "Authorization: Bearer $CF_TOKEN" -H "Content-Type: application/json" "$@"; }
+
+          echo "Looking up zone $ZONE ..."
+          existing=$(api "https://api.cloudflare.com/client/v4/zones?name=$ZONE&account.id=$CF_ACCOUNT")
+          zid=$(echo "$existing" | jq -r '.result[0].id // empty')
+
+          if [ -z "$zid" ]; then
+            echo "Zone not found — creating ..."
+            created=$(api -X POST "https://api.cloudflare.com/client/v4/zones" \
+              --data "{\"name\":\"$ZONE\",\"account\":{\"id\":\"$CF_ACCOUNT\"},\"type\":\"full\"}")
+            ok=$(echo "$created" | jq -r '.success')
+            if [ "$ok" != "true" ]; then
+              echo "Zone creation FAILED:"; echo "$created" | jq '.errors'
+              echo "## ❌ Zone creation failed" >> "$GITHUB_STEP_SUMMARY"
+              echo '```json' >> "$GITHUB_STEP_SUMMARY"
+              echo "$created" | jq '.errors' >> "$GITHUB_STEP_SUMMARY"
+              echo '```' >> "$GITHUB_STEP_SUMMARY"
+              exit 1
+            fi
+            zone="$created"
+          else
+            echo "Zone already exists: $zid"
+            zone=$(api "https://api.cloudflare.com/client/v4/zones/$zid")
+          fi
+
+          status=$(echo "$zone" | jq -r '.result.status // .result[0].status')
+          ns=$(echo "$zone" | jq -r '(.result.name_servers // .result[0].name_servers)[]')
+
+          {
+            echo "## Cloudflare zone: $ZONE"
+            echo ""
+            echo "- **Status:** \`$status\`"
+            echo "- **Nameservers (set these at the registrar):**"
+            echo "$ns" | sed 's/^/  - `/;s/$/`/'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+          echo "=== NAMESERVERS ==="
+          echo "$ns"
+          echo "=== STATUS: $status ==="
