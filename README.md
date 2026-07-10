@@ -18,6 +18,35 @@ Documentus, Bookius, School Portal, … build on it).
 
 Product idea & strategy: `backstage/spec/ideas/remindius.md`.
 
+## Outstanding tasks
+
+Bootstrap status (2026-07-10). Done: repo scaffolded from `sneat-ext-template`,
+landing rewritten & building, domain wired to `remindius.app`, product card on
+sneat.co, idea recorded in backstage.
+
+Remaining:
+
+- [ ] **Deploy to Cloudflare** — blocked: no `CLOUDFLARE_API_TOKEN` and
+  `wrangler` is unauthenticated (`wrangler login` is interactive). See
+  [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md).
+- [ ] **Cloudflare zone** — confirm `remindius.app` is an active zone in the
+  Sneat Cloudflare account, then attach it as a **Custom Domain** on the
+  `remindius` worker (`Zone:DNS:Edit`).
+- [ ] **CI secrets** — add `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID`
+  repository secrets so the **Deploy landings** GitHub Action can run.
+- [ ] **Google Analytics** — replace the `G-XXXXXXXXXX` placeholder in
+  `landings/src/layouts/BaseLayout.astro` (and the app `environment.ts`) with
+  `remindius.app`'s GA4 Measurement ID from `sneat-ops/data/ga-properties.json`.
+- [ ] **OG image** — add `landings/public/og.png` (referenced by `BaseLayout.astro`).
+- [ ] **Full app build** — run `pnpm install` (repo root) + `nx build remindius-app`;
+  only the Astro landing has been verified so far.
+- [ ] **Feature spec** — promote the idea into `backstage/spec/features/remindius/…`
+  (Responsibility Core: the object + `draft|active|snoozed|completed|cancelled|declined|expired`
+  state machine + acceptance criteria).
+- [ ] **First vertical slice** — create → assign-to-contact → mark-done,
+  persisted at `/spaces/{spaceID}/ext/remindius/…`, before wiring the shared
+  internal API for RenewOn / Debtus.
+
 ## Repo model
 
 This is the `remindius` product/app/implementation repo, scaffolded from
