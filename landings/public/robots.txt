@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://remindius.app/sitemap-index.xml

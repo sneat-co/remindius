@@ -1,0 +1,319 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ServiceCard from "../components/ServiceCard.astro";
+
+// Remindius landing — shared reminders, delegated responsibilities and gentle
+// follow-ups. Tone: clear, practical, modest, useful. No over-promising.
+
+const useCases = [
+  { icon: "🗑️", text: "“Put the bins out Friday morning.” — assigned to a partner, marked done, no second text." },
+  { icon: "🎒", text: "“Bring the PE kit.” — a recurring school-day reminder for a child." },
+  { icon: "💸", text: "“You still owe me €25 from dinner.” — a gentle nudge, no awkward conversation." },
+  { icon: "🏠", text: "“Rent is due.” — a landlord reminds a tenant; it escalates gently if unconfirmed." },
+  { icon: "🚗", text: "“Your car service is due.” — from Assetus, tracked as a responsibility." },
+  { icon: "🛂", text: "“Your passport expires soon.” — from Documentus, never a surprise." },
+];
+
+const ecosystem = [
+  { emoji: "🔁", name: "RenewOn", text: "Renewals & failed payments become tracked responsibilities." },
+  { emoji: "💸", name: "Debtus", text: "Gentle repayment follow-ups in a non-confrontational voice." },
+  { emoji: "📅", name: "Calendarius", text: "Owns the when & where; Remindius references it, never duplicates it." },
+  { emoji: "📇", name: "Contactius", text: "The people you assign, delegate to, and keep in the loop." },
+  { emoji: "📦", name: "Assetus", text: "Service, warranty and maintenance reminders on the things you own." },
+  { emoji: "📄", name: "Documentus", text: "Passport, licence and document expiry — surfaced in time." },
+  { emoji: "📆", name: "Bookius", text: "Appointment and booking reminders that actually get confirmed." },
+  { emoji: "🎓", name: "School Portal", text: "Teachers remind parents; coaches remind players." },
+];
+---
+
+<BaseLayout>
+  <!-- 1. Hero -->
+  <section class="hero">
+    <div class="container">
+      <h1>Never forget <span class="accent">what matters.</span></h1>
+      <p class="lede">
+        Remindius turns a reminder into a <strong>shared responsibility</strong> —
+        with someone responsible, a due time, and a gentle nudge until it’s done.
+        Shared reminders for real life: families, friends, teams and businesses.
+      </p>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#early-access">Get early access</a>
+        <a class="btn btn-secondary" href="#problem">See how it works</a>
+      </div>
+
+      <p class="microcopy">🔒 Private by default · 🤝 Sharing is always explicit · 🆓 Free to start</p>
+    </div>
+  </section>
+
+  <!-- 2. Problem -->
+  <section id="problem" class="section">
+    <div class="container">
+      <div class="text-center section-head">
+        <p class="eyebrow">The problem</p>
+        <h2>A reminder is really a promise</h2>
+        <p class="section-sub">
+          You don’t want yourself — or the people you rely on — to forget
+          something important. But a notification only pings <em>you</em>. The
+          thing that actually matters is the commitment behind it: who’s
+          responsible, is it done, and what happens if it slips.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Personal reminders -->
+  <section class="section soft">
+    <div class="container">
+      <div class="text-center section-head">
+        <p class="eyebrow">Personal reminders</p>
+        <h2>Start with your own</h2>
+      </div>
+      <div class="grid grid-3 why">
+        <div class="why-tile"><span aria-hidden="true">⏰</span><h3>Due Friday morning</h3></div>
+        <div class="why-tile"><span aria-hidden="true">🔁</span><h3>Recurring, not repetitive</h3></div>
+        <div class="why-tile"><span aria-hidden="true">✅</span><h3>Mark done &amp; move on</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Shared responsibilities -->
+  <section id="shared" class="section">
+    <div class="container">
+      <div class="text-center section-head">
+        <p class="eyebrow">Shared responsibilities</p>
+        <h2>Assign it, delegate it, confirm it</h2>
+      </div>
+      <div class="grid grid-2 featured">
+        <ServiceCard
+          icon="🤝"
+          title="Assigned to someone — not just you"
+          examples="A reminder can have a responsible person who isn’t the creator. They can Mark done, Snooze, say ‘Can’t do it’, or ‘Ask someone else’ — and you see the state change instead of sending another text."
+          status="live"
+          href="#early-access"
+          cta="Get early access"
+        />
+        <ServiceCard
+          icon="👀"
+          title="Observers &amp; follow-ups"
+          examples="Add explicit observers who can see what’s assigned. Follow-ups keep a due promise moving — ‘Waiting for confirmation’, ‘Friendly reminder sent’ — without anyone having to nag."
+          status="soon"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Gentle accountability -->
+  <section id="gentle" class="section soft">
+    <div class="container">
+      <div class="text-center section-head">
+        <p class="eyebrow">Gentle accountability</p>
+        <h2>A nudge, never a nag</h2>
+        <p class="section-sub">
+          Remindius is built to protect the relationship, not strain it. The
+          responsible person always sees what’s theirs; escalation is the pace
+          <em>you</em> choose; and for money, the tone stays kind —
+          <br class="hide-mobile" />
+          <span class="quote">“Alex gently reminded you about €25 from dinner.”</span>
+          <br class="hide-mobile" />
+          No awkward conversation needed.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Built across Sneat -->
+  <section id="ecosystem" class="section">
+    <div class="container">
+      <div class="text-center section-head">
+        <p class="eyebrow">Built across Sneat</p>
+        <h2>One responsibility layer for the whole ecosystem</h2>
+        <p class="section-sub">
+          Remindius is useful on its own — and it’s the shared reminder engine
+          other Sneat apps build on, so you get one gentle, consistent voice
+          instead of a dozen apps all nagging differently.
+        </p>
+      </div>
+      <div class="grid grid-4 eco">
+        {ecosystem.map((e) => (
+          <div class="eco-tile">
+            <span class="eco-emoji" aria-hidden="true">{e.emoji}</span>
+            <h3>{e.name}</h3>
+            <p>{e.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Example use cases -->
+  <section id="examples" class="section soft">
+    <div class="container">
+      <div class="text-center section-head">
+        <p class="eyebrow">Example use cases</p>
+        <h2>Real life, remembered</h2>
+      </div>
+      <div class="grid grid-2 examples">
+        {useCases.map((u) => (
+          <div class="example">
+            <span class="example-icon" aria-hidden="true">{u.icon}</span>
+            <p>{u.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Privacy and control -->
+  <section id="privacy" class="section">
+    <div class="container">
+      <div class="text-center section-head">
+        <p class="eyebrow">Privacy &amp; control</p>
+        <h2>Your responsibilities, your data</h2>
+      </div>
+      <div class="grid grid-3 why">
+        <div class="why-tile"><span aria-hidden="true">🔒</span><h3>Private by default</h3></div>
+        <div class="why-tile"><span aria-hidden="true">🤝</span><h3>Sharing is explicit</h3></div>
+        <div class="why-tile"><span aria-hidden="true">🚫</span><h3>We never sell your data</h3></div>
+      </div>
+      <p class="microcopy text-center">
+        The responsible person sees what’s theirs. Observers are explicit. Our
+        business model is the value of the tools — never selling relationship or
+        task data.
+      </p>
+    </div>
+  </section>
+
+  <!-- 9. Early access / coming soon -->
+  <section id="early-access" class="section cta-band">
+    <div class="container text-center">
+      <h2>Coming soon — get early access</h2>
+      <p>Remindius is being built in the open on the Sneat platform. Tell us the reminder you never want to forget.</p>
+      <a class="btn btn-primary" href="mailto:hello@remindius.app?subject=Remindius%20early%20access">Request early access</a>
+      <p class="microcopy">Built for Sneat · useful standalone · free to start.</p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .hero {
+    background: linear-gradient(
+      135deg,
+      var(--brand-hero-1) 0%,
+      var(--brand-hero-2) 100%
+    );
+    padding-block: var(--space-5);
+    text-align: center;
+  }
+  .hero h1 {
+    font-size: clamp(2.2rem, 6vw, 3.4rem);
+  }
+  .hero .accent {
+    color: var(--color-accent);
+  }
+  .lede {
+    font-size: 1.15rem;
+    max-width: 54ch;
+    margin-inline: auto;
+    color: var(--brand-ink);
+    opacity: 0.85;
+  }
+  .cta-row {
+    display: flex;
+    gap: var(--space-2);
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: var(--space-3);
+  }
+  .microcopy {
+    margin-top: var(--space-2);
+    margin-bottom: 0;
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+  }
+  .section-sub {
+    max-width: 60ch;
+    margin-inline: auto;
+    color: var(--color-text-muted);
+  }
+  .quote {
+    color: var(--color-accent-strong);
+    font-weight: 600;
+    font-style: italic;
+  }
+
+  /* Personal / privacy tiles */
+  .why-tile {
+    background: var(--brand-hero-1);
+    border-radius: var(--brand-radius);
+    padding: var(--space-3);
+    text-align: center;
+  }
+  .why-tile span {
+    font-size: 1.6rem;
+  }
+  .why-tile h3 {
+    font-size: 1rem;
+    margin: 0.4rem 0 0;
+  }
+
+  .featured {
+    align-items: stretch;
+    max-width: 880px;
+    margin-inline: auto;
+  }
+
+  /* Ecosystem grid */
+  .eco-tile {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--brand-radius);
+    padding: var(--space-3);
+    text-align: center;
+  }
+  .eco-emoji {
+    font-size: 1.8rem;
+    display: block;
+  }
+  .eco-tile h3 {
+    font-size: 1.05rem;
+    margin: 0.4rem 0 0.3rem;
+  }
+  .eco-tile p {
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+    margin: 0;
+  }
+
+  /* Example use cases */
+  .example {
+    display: flex;
+    gap: var(--space-2);
+    align-items: flex-start;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--brand-radius);
+    padding: var(--space-3);
+  }
+  .example-icon {
+    font-size: 1.5rem;
+    line-height: 1.2;
+  }
+  .example p {
+    margin: 0;
+  }
+
+  .cta-band {
+    background: var(--brand-soft);
+    text-align: center;
+  }
+  .cta-band .btn {
+    margin-top: var(--space-1);
+  }
+
+  @media (max-width: 640px) {
+    .hide-mobile {
+      display: none;
+    }
+  }
+</style>

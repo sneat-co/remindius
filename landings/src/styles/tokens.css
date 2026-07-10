@@ -1,0 +1,38 @@
+/*
+ * Remindius landing design tokens.
+ *
+ * Brand feeling: gentle, warm, trustworthy — a friendly nudge, not a nag.
+ * Palette is a warm amber/honey ("Friday morning", a soft bell) that keeps
+ * Remindius visually distinct from its ecosystem siblings (ReQuoter = teal,
+ * Surpriseless = indigo+amber, Sneat = default indigo). Everything else maps
+ * onto these tokens via global.css, so this file is the single place to re-theme.
+ */
+:root {
+  /* Brand */
+  --brand-primary: #c2570c;        /* primary — CTAs, accents (white text ~AA) */
+  --brand-primary-strong: #9a4308; /* hover / shade */
+  --brand-accent: #f6a531;         /* light accent — the "highlight" word */
+  --brand-ink: #26201a;            /* primary text + footer (warm near-black) */
+  --brand-muted: #6b6259;          /* muted text */
+
+  /* Chrome */
+  --brand-bg: #fffdf9;            /* page background (warm off-white) */
+  --brand-surface: #ffffff;       /* cards */
+  --brand-soft: #fdf5e9;          /* alt section */
+  --brand-hero-1: #fff5e4;        /* hero gradient top */
+  --brand-hero-2: #ffe8c7;        /* hero gradient bottom */
+  --brand-border: #f0e6d6;
+  --brand-danger: #d64545;
+
+  /* Status pills */
+  --brand-live-bg: #ffedd0;
+  --brand-live-ink: #9a4308;
+  --brand-soon-bg: #f0ece4;
+  --brand-soon-ink: #6b6259;
+
+  /* Type & shape */
+  --brand-font-sans: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --brand-radius: 16px;
+  --brand-radius-pill: 999px;
+  --brand-shadow: 0 10px 26px rgba(38, 32, 26, 0.12);
+}
