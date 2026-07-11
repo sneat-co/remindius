@@ -67,7 +67,7 @@ func CreateReminder(ctx facade.ContextWithUser, request dto4remindius.CreateRemi
 					Status:          dbo4remindius.StatusActive,
 					Priority:        priority,
 					AssignedTo:      assignedTo,
-					DueAt:           strings.TrimSpace(request.DueAt),
+					Due:             normalizeDue(request.Due),
 					SourceProduct:   sourceProduct,
 					SourceEntityRef: request.SourceEntityRef,
 				},
@@ -121,4 +121,19 @@ func CreateReminder(ctx facade.ContextWithUser, request dto4remindius.CreateRemi
 		},
 	)
 	return
+}
+
+// normalizeDue trims the due spec and collapses an all-empty spec to nil.
+func normalizeDue(due *dbo4remindius.DueSpec) *dbo4remindius.DueSpec {
+	if due == nil {
+		return nil
+	}
+	due.Date = strings.TrimSpace(due.Date)
+	due.Time = strings.TrimSpace(due.Time)
+	due.HappeningID = strings.TrimSpace(due.HappeningID)
+	due.Text = strings.TrimSpace(due.Text)
+	if due.IsEmpty() {
+		return nil
+	}
+	return due
 }

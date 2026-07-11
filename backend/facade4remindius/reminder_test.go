@@ -45,6 +45,30 @@ func TestCreateReminder_AssignedToAnother(t *testing.T) {
 	}
 }
 
+func TestCreateReminder_WithCalendariusDue(t *testing.T) {
+	_ = newTestDBWithSpace(t, testSpaceID, testUserID)
+	req := createReq("Passport renewal", testUserID)
+	req.Due = &dbo4remindius.DueSpec{Date: "2026-08-01", Time: "09:00", Text: "before holiday"}
+	id := createReminder(t, testUserID, req)
+
+	got, err := GetReminder(userCtx(testUserID), reminderRequest(testSpaceID, id))
+	if err != nil {
+		t.Fatalf("GetReminder failed: %v", err)
+	}
+	if got.Data.Due == nil || got.Data.Due.Date != "2026-08-01" || got.Data.Due.Time != "09:00" {
+		t.Errorf("due = %+v, want date 2026-08-01 time 09:00", got.Data.Due)
+	}
+}
+
+func TestCreateReminder_InvalidDueRejected(t *testing.T) {
+	_ = newTestDBWithSpace(t, testSpaceID, testUserID)
+	req := createReq("Bad due", testUserID)
+	req.Due = &dbo4remindius.DueSpec{Date: "not-a-date"}
+	if _, err := CreateReminder(userCtx(testUserID), req); err == nil {
+		t.Error("CreateReminder with an invalid due date should be rejected")
+	}
+}
+
 // AC: mark-done-completes
 func TestMarkDone_Completes(t *testing.T) {
 	_ = newTestDBWithSpace(t, testSpaceID, testUserID)

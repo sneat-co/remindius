@@ -33,7 +33,9 @@ type CreateReminderRequest struct {
 
 	// AssignedTo is the responsible person; defaults to the creating user.
 	AssignedTo string `json:"assignedTo,omitempty"`
-	DueAt      string `json:"dueAt,omitempty"`
+
+	// Due references when it's due — a Calendarius date and/or happening.
+	Due *dbo4remindius.DueSpec `json:"due,omitempty"`
 
 	// Priority defaults to "normal" when empty.
 	Priority        dbo4remindius.Priority `json:"priority,omitempty"`

@@ -50,10 +50,10 @@ type ReminderBase struct {
 	// from CreatedBy.
 	AssignedTo string `json:"assignedTo" firestore:"assignedTo"`
 
-	// DueAt is a loose due time for the slice (e.g. "Friday morning"). It
-	// graduates to a Calendarius date/event reference — Remindius does not own
-	// time primitives.
-	DueAt string `json:"dueAt,omitempty" firestore:"dueAt,omitempty"`
+	// Due references when the reminder is due — a Calendarius date and/or
+	// happening (see DueSpec). Nil for an undated responsibility. Remindius does
+	// not own time primitives.
+	Due *DueSpec `json:"due,omitempty" firestore:"due,omitempty"`
 
 	// SourceProduct is the product that created/owns the responsibility
 	// (manual, debtus, renewon, …); SourceEntityRef is its back-reference.
@@ -77,6 +77,9 @@ func (v ReminderBase) Validate() error {
 	}
 	if v.Priority != "" && !isKnownPriority(v.Priority) {
 		return validation.NewErrBadRecordFieldValue("priority", "unknown value: "+v.Priority)
+	}
+	if err := v.Due.Validate(); err != nil {
+		return validation.NewErrBadRecordFieldValue("due", err.Error())
 	}
 	return nil
 }
