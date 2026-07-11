@@ -17,4 +17,7 @@ func RegisterHttpRoutes(handle extension.HTTPHandleFunc) {
 	handle(http.MethodPost, "/v0/remindius/decline", httpPostDecline)
 	handle(http.MethodPost, "/v0/remindius/cancel", httpPostCancel)
 	handle(http.MethodPost, "/v0/remindius/delegate", httpPostDelegate)
+
+	// Scheduler-triggered sweep of due reminders (nudge + expire). Infra-secured.
+	handle(http.MethodPost, "/v0/remindius/cron/sweep", httpCronSweep)
 }

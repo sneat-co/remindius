@@ -27,6 +27,19 @@ type SweepResult struct {
 	Expired int
 }
 
+// recipientResolver is the host-provided resolver (sneat-go wires the real one
+// via SetRecipientResolver at start-up). Nil means in-app only.
+var recipientResolver RecipientResolver
+
+// SetRecipientResolver installs the assignedTo → Recipient resolver.
+func SetRecipientResolver(r RecipientResolver) { recipientResolver = r }
+
+// RunDueSweep runs a sweep using the wired resolver. This is the scheduler entry
+// point (called from the cron HTTP handler).
+func RunDueSweep(ctx context.Context, now time.Time) (SweepResult, error) {
+	return SweepDueReminders(ctx, now, recipientResolver)
+}
+
 // SweepDueReminders finds active/snoozed reminders due on or before `now` across
 // ALL spaces and, for each, sends a gentle nudge (resolved recipient + default
 // channel policy) and expires it when its due date has passed. It runs as a
