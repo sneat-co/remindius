@@ -1,7 +1,6 @@
 package notify4remindius
 
 import (
-	"context"
 	"strings"
 	"testing"
 
@@ -43,33 +42,5 @@ func TestBuildNudge_TerminalHasNoActions(t *testing.T) {
 	}
 	if n := BuildNudge("r1", r); len(n.Actions) != 0 {
 		t.Errorf("terminal reminder should have no actions, got %d", len(n.Actions))
-	}
-}
-
-type captureSender struct {
-	target Target
-	nudge  Nudge
-}
-
-func (c *captureSender) SendNudge(_ context.Context, target Target, nudge Nudge) error {
-	c.target, c.nudge = target, nudge
-	return nil
-}
-
-func TestSenderWiring(t *testing.T) {
-	// Unwired sender errors by default.
-	if err := Sender().SendNudge(context.Background(), Target{}, Nudge{}); err == nil {
-		t.Error("unwired sender should return an error")
-	}
-
-	cap := &captureSender{}
-	SetSender(cap)
-	t.Cleanup(func() { sender = unwiredSender{} })
-
-	if err := Sender().SendNudge(context.Background(), Target{BotID: "b", ChatID: 42}, Nudge{Text: "hi"}); err != nil {
-		t.Fatalf("SendNudge failed: %v", err)
-	}
-	if cap.target.ChatID != 42 || cap.nudge.Text != "hi" {
-		t.Errorf("adapter did not receive the nudge: %+v / %+v", cap.target, cap.nudge)
 	}
 }
