@@ -19,11 +19,14 @@ export interface CreateReminderInput {
 
 // In-memory reminder store for the first vertical slice. It owns the lifecycle
 // state machine (reminder.ts) and demonstrates create → assign → snooze /
-// decline / delegate → mark-done end to end. Persistence is deliberately NOT
-// wired here yet: the next step is a dalgo-backed implementation storing at
-// /spaces/{spaceID}/ext/remindius/... via the ext-remindius backend, behind the
-// same method surface (the eventual CreateReminder/Assign/Complete/Snooze/
-// Delegate/Escalate/Watch API). Provided at the reminders route.
+// decline / delegate → mark-done end to end.
+//
+// The dalgo persistence layer now exists in the Go backend
+// (`backend/facade4remindius`: Create/MarkDone/Snooze/Wake/Decline/Cancel/
+// Delegate/GetReminder, storing at /spaces/{spaceID}/ext/remindius/reminders/…).
+// The remaining wiring is to swap the in-memory methods below for calls to that
+// backend (via its HTTP api + the @sneat/* data services) — the method surface
+// here is intentionally shaped to match. Provided at the reminders route.
 @Injectable()
 export class ReminderService {
   private readonly _reminders = signal<Reminder[]>(seed());

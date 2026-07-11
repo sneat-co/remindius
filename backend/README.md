@@ -1,0 +1,71 @@
+# remindius/backend
+
+The Go backend for the **Remindius** extension — the dalgo persistence layer for
+the reminder/responsibility engine. Reminders are stored per-space at:
+
+```
+/spaces/{spaceID}/ext/remindius/reminders/{reminderID}
+```
+
+Module: `github.com/sneat-co/remindius/backend` (go 1.26). Built on the shared
+Sneat platform (`sneat-go-core`, `sneat-core-modules/spaceus`) and
+[DALgo](https://dalgo.io), following the same space-module pattern as
+`listus/backend` and `contactus/backend`.
+
+> **Naming note:** the *implementation* backend lives at `<id>/backend`
+> (here, `remindius/backend`), matching every other Sneat extension. `ext-<id>`
+> is reserved for the thin, public extension-definition/contract repo.
+
+## Layout
+
+```
+const4remindius/    ExtensionID = "remindius"
+dbo4remindius/      ReminderDbo (the responsibility object), ReminderBrief,
+                    RemindiusSpaceDbo, and the lifecycle state machine (status.go)
+dal4remindius/      keys/entries, get, and the space-scoped reminder worker
+dto4remindius/      request/response DTOs (embed dto4spaceus.SpaceRequest)
+facade4remindius/   the only layer that touches dalgo: Create / MarkDone /
+                    Snooze / Wake / Decline / Cancel / Delegate / GetReminder
+```
+
+## The responsibility object & lifecycle
+
+`ReminderDbo` carries the responsibility (title, description, `assignedTo`,
+observers, `dueAt`, priority, `sourceProduct`/`sourceEntityRef`, and an
+append-only `history`), plus the standard audit + space/user-ID fields. Its
+`status` moves through the state machine specified in
+[`backstage/spec/features/remindius/responsibility-core`](https://github.com/sneat-co/backstage/blob/main/spec/features/remindius/responsibility-core/README.md):
+
+```
+draft ─▶ active ⇄ snoozed ─▶ completed | declined | cancelled | expired
+```
+
+`completed`/`declined`/`cancelled`/`expired` are terminal. Illegal transitions
+are rejected (`dbo4remindius.CanTransition`). Every transition appends a
+`HistoryEntry` and writes the authoritative record; the denormalised space brief
+is kept best-effort in sync.
+
+## Access boundary
+
+All operations run through `dal4spaceus` workers, which enforce that the calling
+user is a member of the owning space — a non-member cannot read or write another
+space's reminders.
+
+## Develop
+
+```sh
+cd backend
+go build ./...
+go vet ./...
+go test ./...
+```
+
+## Not yet wired (follow-ups)
+
+- **HTTP surface** (`api4remindius` + `module.go`) exposing the facades, and
+  registration in `sneat-go`.
+- **Frontend**: the Angular app's in-memory `ReminderService`
+  (`apps/remindius-app/src/app/reminders/`) still needs to call this backend
+  (via the API + `@sneat/*` data services) instead of holding reminders in memory.
+- **DueAt → Calendarius**: `dueAt` is a loose string for now; it graduates to a
+  Calendarius date/event reference (Calendarius owns time primitives).
