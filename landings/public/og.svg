@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="'Poppins', 'Segoe UI', system-ui, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff5e4"/>
+      <stop offset="1" stop-color="#ffe8c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="12" fill="#c2570c"/>
+
+  <!-- bell mark -->
+  <g transform="translate(120 150)" fill="#c2570c">
+    <path d="M60 8 a10 10 0 0 1 20 0 a54 54 0 0 1 34 50 v26 l18 22 v10 H8 v-10 l18-22 v-26 a54 54 0 0 1 34-50 z"/>
+    <path d="M52 128 a18 18 0 0 0 36 0 z"/>
+  </g>
+
+  <text x="230" y="205" font-size="104" font-weight="800" fill="#26201a">Remindius</text>
+  <text x="232" y="300" font-size="52" font-weight="700" fill="#c2570c">Never forget what matters.</text>
+
+  <text x="120" y="430" font-size="40" font-weight="600" fill="#26201a">Shared reminders &amp; responsibilities</text>
+  <text x="120" y="490" font-size="32" font-weight="400" fill="#6b6259">Assigned · delegated · gently confirmed — a nudge, never a nag.</text>
+
+  <text x="120" y="575" font-size="26" font-weight="600" fill="#9a4308">remindius.app</text>
+  <text x="1080" y="575" font-size="24" font-weight="400" fill="#6b6259" text-anchor="end">built on Sneat</text>
+</svg>
