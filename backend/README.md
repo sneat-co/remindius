@@ -85,8 +85,13 @@ go test ./...
 
 ## Remaining follow-ups
 
-- **DueAt → Calendarius** — `dueAt` is a loose string for now; it graduates to a
-  Calendarius date/event reference (Calendarius owns time primitives).
+- **DueAt → Calendarius (partial ✅)** — `due` is now a structured `DueSpec`
+  (`dbo4remindius/due.go`): `Date`/`Time` validated with the same
+  `sneat-go-core/validate` functions Calendarius uses, plus a `HappeningID`
+  reference seam and an optional human `Text`. Live (backend v0.1.1). The
+  remaining step is the two-way link — creating/binding an actual Calendarius
+  happening (event) and surfacing it in the reminder — plus recurrence via
+  Calendarius `RepeatPeriod`.
 - **Brief sync in dalgo2memory** — transitions write the full record; the
   denormalised space brief is field-path updated (best-effort; ignored in the
   in-memory test adapter).
