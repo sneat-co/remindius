@@ -18,6 +18,7 @@ require (
 	github.com/mschoch/smat v0.2.0 // indirect
 	github.com/strongo/analytics v0.2.5 // indirect
 	github.com/strongo/decimal v0.1.1 // indirect
+	github.com/strongo/delaying v0.2.1 // indirect
 	github.com/strongo/logus v0.4.1 // indirect
 	github.com/strongo/slice v0.3.5 // indirect
 )
