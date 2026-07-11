@@ -1,3 +1,12 @@
+packages:
+  - 'apps/*'
+  - 'libs/**'
+overrides:
+  # Collapse the duplicate @angular/core that @angular/fire@20 introduces
+  # (platform-browser-dynamic@20 -> compiler@20), which breaks nx build with
+  # TS2345. $-refs track the framework automatically (no version to maintain).
+  '@angular/compiler': '$@angular/core'
+  '@angular-devkit/core': '$@angular/build'
 allowBuilds:
   '@firebase/util': true
   '@parcel/watcher': true
@@ -10,6 +19,7 @@ allowBuilds:
   nx: true
   protobufjs: true
   unrs-resolver: true
+minimumReleaseAge: 1440
 minimumReleaseAgeExclude:
   - '@sneat/*'
 onlyBuiltDependencies:
