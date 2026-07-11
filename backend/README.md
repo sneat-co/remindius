@@ -83,6 +83,24 @@ go test ./...
   `/spaces/{spaceID}/ext/remindius/reminders`. Client writes go through the API
   (admin SDK), not client Firestore.
 
+## Gentle Nudge & Escalation (in progress)
+
+- **`expired` computation ✅** — `facade4remindius.ExpireIfOverdue` +
+  `DueSpec.IsPastDate` transition an overdue active/snoozed reminder to
+  `expired` (the "what happens if you do nothing" path). Tested.
+- **Nudge builder + delivery port ✅** — `notify4remindius`: `BuildNudge`
+  composes a gentle message + Mark done / Snooze inline actions
+  (`remind_nudge?reminder=<id>&action=…`); a `MessageSender` port
+  (`SetSender`/`Sender`) lets sneat-go wire a real channel adapter. The core
+  module stays free of any bot framework. Tested.
+- **Remaining (in sneat-go, needs bot/identity decisions):** the Telegram
+  adapter (`tgbotapi` + `botsettings`) implementing `MessageSender`; the
+  responsible-person → Telegram chat **linking** (the crux — how a reminder
+  reaches a contact on Telegram); the Mark done / Snooze **callback commands**;
+  and the **cron sweep** (`/cron/…`) that enumerates due reminders → runs
+  `ExpireIfOverdue` + sends nudges. `ExpireIfOverdue` and `notify4remindius`
+  are left untagged until this caller ships.
+
 ## Remaining follow-ups
 
 - **DueAt → Calendarius (partial ✅)** — `due` is now a structured `DueSpec`
