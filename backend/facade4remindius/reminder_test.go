@@ -2,6 +2,7 @@ package facade4remindius
 
 import (
 	"testing"
+	"time"
 
 	"github.com/sneat-co/remindius/backend/dbo4remindius"
 	"github.com/sneat-co/remindius/backend/dto4remindius"
@@ -66,6 +67,45 @@ func TestCreateReminder_InvalidDueRejected(t *testing.T) {
 	req.Due = &dbo4remindius.DueSpec{Date: "not-a-date"}
 	if _, err := CreateReminder(userCtx(testUserID), req); err == nil {
 		t.Error("CreateReminder with an invalid due date should be rejected")
+	}
+}
+
+func TestExpireIfOverdue(t *testing.T) {
+	_ = newTestDBWithSpace(t, testSpaceID, testUserID)
+	now := time.Now()
+	yesterday := now.AddDate(0, 0, -1).Format("2006-01-02")
+	tomorrow := now.AddDate(0, 0, 1).Format("2006-01-02")
+
+	// Overdue → expires.
+	overdue := createReq("Overdue", testUserID)
+	overdue.Due = &dbo4remindius.DueSpec{Date: yesterday}
+	overdueID := createReminder(t, testUserID, overdue)
+	expired, err := ExpireIfOverdue(userCtx(testUserID), reminderRequest(testSpaceID, overdueID), now)
+	if err != nil {
+		t.Fatalf("ExpireIfOverdue failed: %v", err)
+	}
+	if !expired {
+		t.Error("overdue reminder should expire")
+	}
+	if s := getStatus(t, testUserID, overdueID); s != dbo4remindius.StatusExpired {
+		t.Errorf("status = %q, want expired", s)
+	}
+
+	// Future due → not expired.
+	future := createReq("Future", testUserID)
+	future.Due = &dbo4remindius.DueSpec{Date: tomorrow}
+	futureID := createReminder(t, testUserID, future)
+	if expired, _ = ExpireIfOverdue(userCtx(testUserID), reminderRequest(testSpaceID, futureID), now); expired {
+		t.Error("future-dated reminder should not expire")
+	}
+
+	// No due date → not expired.
+	undated := createReminder(t, testUserID, createReq("Undated", testUserID))
+	if expired, _ = ExpireIfOverdue(userCtx(testUserID), reminderRequest(testSpaceID, undated), now); expired {
+		t.Error("undated reminder should not expire")
+	}
+	if s := getStatus(t, testUserID, undated); s != dbo4remindius.StatusActive {
+		t.Errorf("undated status = %q, want active", s)
 	}
 }
 
