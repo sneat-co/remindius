@@ -60,12 +60,26 @@ go vet ./...
 go test ./...
 ```
 
-## Not yet wired (follow-ups)
+## Wired end-to-end ✅
 
-- **HTTP surface** (`api4remindius` + `module.go`) exposing the facades, and
-  registration in `sneat-go`.
-- **Frontend**: the Angular app's in-memory `ReminderService`
-  (`apps/remindius-app/src/app/reminders/`) still needs to call this backend
-  (via the API + `@sneat/*` data services) instead of holding reminders in memory.
-- **DueAt → Calendarius**: `dueAt` is a loose string for now; it graduates to a
+- **HTTP surface** — `api4remindius` exposes `POST /v0/remindius/{create_reminder,
+  mark_done,snooze,wake,decline,cancel,delegate}`; `remindiusext.Extension()`
+  registers them.
+- **sneat-go** — registered in `pkg/sneatmain/sneat_main.go` (module `v0.1.0`);
+  server build + registration test green.
+- **Frontend** — the app's `ReminderService`
+  (`apps/remindius-app/src/app/reminders/`) calls these endpoints via
+  `SneatApiService` and reads the live list from Firestore; the page is
+  space-scoped (`/space/:spaceType/:spaceID/reminders`).
+
+## Remaining follow-ups
+
+- **Deploy sneat-go** — the endpoints are in `main` but the server must be
+  redeployed for them to be live on `api.sneat.cloud`.
+- **Firestore rules** — reads of `/spaces/{spaceID}/ext/remindius/reminders`
+  need space-member read rules in `sneat-firebase`.
+- **DueAt → Calendarius** — `dueAt` is a loose string for now; it graduates to a
   Calendarius date/event reference (Calendarius owns time primitives).
+- **Brief sync in dalgo2memory** — transitions write the full record; the
+  denormalised space brief is field-path updated (best-effort; ignored in the
+  in-memory test adapter).
