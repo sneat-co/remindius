@@ -37,3 +37,21 @@ test('space-scoped lists route loads without crashing', async ({ page }) => {
     [],
   );
 });
+
+test('space-scoped reminders route loads without crashing', async ({
+  page,
+}) => {
+  const pageErrors: string[] = [];
+  page.on('pageerror', (e) => pageErrors.push(String(e)));
+
+  // Lazy-loads the reminders page (backend-connected). Unauthenticated, this
+  // redirects to login; the assertion is that the route resolves and the app
+  // handles it without throwing.
+  await page.goto('/space/family/smoke-test-space/reminders');
+
+  await expect(page.locator('remindius-root')).toBeAttached();
+
+  expect(pageErrors, `uncaught page errors:\n${pageErrors.join('\n')}`).toEqual(
+    [],
+  );
+});
