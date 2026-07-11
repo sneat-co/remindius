@@ -8,6 +8,15 @@ import { SneatApiService } from '@sneat/api';
 import { Observable } from 'rxjs';
 import { ReminderStatus } from './reminder';
 
+// When a reminder is due — references Calendarius (date/time in its ISO format,
+// or a happening). Text is an optional human label for a loose due.
+export interface IDue {
+  date?: string; // YYYY-MM-DD
+  time?: string; // HH:MM
+  happeningID?: string;
+  text?: string;
+}
+
 // A reminder as read from Firestore (the Go ReminderDbo shape) plus its doc ID.
 export interface IReminder {
   id: string;
@@ -16,7 +25,7 @@ export interface IReminder {
   status: ReminderStatus;
   priority?: string;
   assignedTo: string;
-  dueAt?: string;
+  due?: IDue;
   sourceProduct?: string;
   createdBy?: string;
   observers?: string[];
@@ -26,7 +35,7 @@ export interface CreateReminderInput {
   title: string;
   description?: string;
   assignedTo?: string;
-  dueAt?: string;
+  due?: IDue;
   priority?: string;
   sourceProduct?: string;
 }

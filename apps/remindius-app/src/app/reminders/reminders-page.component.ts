@@ -23,7 +23,7 @@ import {
 } from '@ionic/angular/standalone';
 import { Observable, of } from 'rxjs';
 import { STATUS_LABEL } from './reminder';
-import { IReminder, ReminderService } from './reminder.service';
+import { IDue, IReminder, ReminderService } from './reminder.service';
 
 // Space-scoped reminders page. Reads a live list from Firestore (the per-space
 // reminders the backend writes) and routes every mutation through the Go facade
@@ -83,11 +83,18 @@ import { IReminder, ReminderService } from './reminder.service';
             name="assignedTo"
           />
           <ion-input
-            label="Due (when)"
+            type="date"
+            label="Due date"
+            labelPlacement="stacked"
+            [(ngModel)]="dueDate"
+            name="dueDate"
+          />
+          <ion-input
+            label="Or a note about when"
             labelPlacement="stacked"
             placeholder="e.g. Friday morning"
-            [(ngModel)]="dueAt"
-            name="dueAt"
+            [(ngModel)]="dueText"
+            name="dueText"
           />
           <ion-button
             expand="block"
@@ -107,7 +114,7 @@ import { IReminder, ReminderService } from './reminder.service';
               <h2>{{ r.title }}</h2>
               <p>
                 Assigned to <strong>{{ r.assignedTo }}</strong>
-                @if (r.dueAt) { · due {{ r.dueAt }} }
+                @if (dueLabel(r.due)) { · due {{ dueLabel(r.due) }} }
                 @if (r.sourceProduct && r.sourceProduct !== 'manual') { · from {{ r.sourceProduct }} }
               </p>
 
@@ -155,21 +162,32 @@ export class RemindersPageComponent {
 
   protected title = '';
   protected assignedTo = '';
-  protected dueAt = '';
+  protected dueDate = '';
+  protected dueText = '';
 
   protected add(): void {
     const title = this.title.trim();
     if (!title || !this.spaceID) return;
+    const date = this.dueDate.trim();
+    const text = this.dueText.trim();
+    const due: IDue | undefined = date || text ? { date: date || undefined, text: text || undefined } : undefined;
     this.run(
       this.svc.create(this.spaceID, {
         title,
         assignedTo: this.assignedTo.trim() || undefined,
-        dueAt: this.dueAt.trim() || undefined,
+        due,
       }),
     );
     this.title = '';
     this.assignedTo = '';
-    this.dueAt = '';
+    this.dueDate = '';
+    this.dueText = '';
+  }
+
+  protected dueLabel(due?: IDue): string {
+    if (!due) return '';
+    if (due.date) return due.time ? `${due.date} ${due.time}` : due.date;
+    return due.text ?? '';
   }
 
   protected markDone(r: IReminder): void {
