@@ -72,12 +72,19 @@ go test ./...
   `SneatApiService` and reads the live list from Firestore; the page is
   space-scoped (`/space/:spaceType/:spaceID/reminders`).
 
+## Live
+
+- **Deployed** — sneat-go auto-deploys to Cloud Run after Go CI on `main`; the
+  registration commit is live and the endpoints serve on `api.sneat.cloud`
+  (`POST /v0/remindius/create_reminder` → `401` auth-required, i.e. registered).
+- **Firestore reads authorised** — the existing `sneat-firebase` rule
+  `match /spaces/{space}/{document=**}` grants `list, read` to space members
+  (`isSpaceItemGrantedToUser`), which already covers
+  `/spaces/{spaceID}/ext/remindius/reminders`. Client writes go through the API
+  (admin SDK), not client Firestore.
+
 ## Remaining follow-ups
 
-- **Deploy sneat-go** — the endpoints are in `main` but the server must be
-  redeployed for them to be live on `api.sneat.cloud`.
-- **Firestore rules** — reads of `/spaces/{spaceID}/ext/remindius/reminders`
-  need space-member read rules in `sneat-firebase`.
 - **DueAt → Calendarius** — `dueAt` is a loose string for now; it graduates to a
   Calendarius date/event reference (Calendarius owns time primitives).
 - **Brief sync in dalgo2memory** — transitions write the full record; the
