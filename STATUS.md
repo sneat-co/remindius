@@ -1,6 +1,6 @@
 # Remindius bootstrap — status report
 
-_Last updated: 2026-07-10_
+_Last updated: 2026-07-11._ **Live at <https://remindius.app>.**
 
 Bootstrap of **Remindius.app** as (a) a standalone Sneat product landing/app
 scaffold and (b) the ecosystem's shared reminder/responsibility engine.
@@ -9,13 +9,16 @@ scaffold and (b) the ecosystem's shared reminder/responsibility engine.
 
 | # | Task | Status |
 |---|------|--------|
-| 1 | Record idea in `backstage` | ✅ Done — pushed |
+| 1 | Record idea in `backstage` | ✅ Done — pushed (idea + `responsibility-core` feature spec) |
 | 2 | Create `sneat-co/remindius` from `sneat-ext-template` | ✅ Done — repo created & pushed |
-| 3 | Configure `remindius.app` domain + Cloudflare | 🟡 Config done, build verified — **deploy blocked** (no CF auth) |
+| 3 | Configure `remindius.app` domain + Cloudflare | ✅ **Deployed & live** (apex on Cloudflare, custom domain attached, CI deploy green) |
 | 4 | Add Remindius to `sneat.co` (`sneat-sites`) | ✅ Done — pushed |
 
-Acceptance criteria: **7 of 8 met**; only "deployed to Cloudflare" is
-outstanding (blocker documented, config proven deploy-ready via dry-run).
+Acceptance criteria: **8 of 8 met.** Follow-on work delivered since: full app
+build verified green on CI, feature spec (`responsibility-core`) written, branded
+OG image shipped, and a first `/reminders` vertical slice (create → assign →
+mark-done). Remaining polish: a real GA4 property (needs GA Admin access) and
+graduating the slice from in-memory to dalgo persistence.
 
 ---
 

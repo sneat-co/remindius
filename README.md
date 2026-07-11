@@ -20,32 +20,37 @@ Product idea & strategy: `backstage/spec/ideas/remindius.md`.
 
 ## Outstanding tasks
 
-Bootstrap status (2026-07-10). Done: repo scaffolded from `sneat-ext-template`,
-landing rewritten & building, domain wired to `remindius.app`, product card on
-sneat.co, idea recorded in backstage.
+Status (2026-07-11). **Live at <https://remindius.app>.**
+
+Done:
+
+- [x] Repo scaffolded from `sneat-ext-template`; landing rewritten & building.
+- [x] Domain wired to `remindius.app`; product card on sneat.co; idea in backstage.
+- [x] **Deployed to Cloudflare** — apex on Cloudflare NS, landing + root-mounted
+  app served by the `remindius` worker (custom domain attached). CI:
+  **Deploy landings + app** GitHub Action (org `CLOUDFLARE_API_TOKEN` +
+  `CLOUDFLARE_ACCOUNT_ID`).
+- [x] **OG image** — `landings/public/og.png` (source `og.svg`), served & in `og:image`.
+- [x] **Full app build** — green on CI (`Successfully ran target build for
+  remindius-app`). Local `nx build` needs `--config.link-workspace-packages=true`
+  and still hits a pnpm peer-dedup skew (`@sneat/core@0.9.0` → a 2nd
+  `@angular/compiler`); CI's environment dedups it.
+- [x] **Feature spec** — idea promoted to `backstage/spec/features/remindius/`
+  (`responsibility-core`: object + `draft|active|snoozed|completed|cancelled|declined|expired`
+  state machine + acceptance criteria).
+- [x] **First vertical slice** — `/reminders`: create → assign → snooze/decline/
+  delegate → mark-done over an in-memory `ReminderService` + the lifecycle state
+  machine (`apps/remindius-app/src/app/reminders/`).
 
 Remaining:
 
-- [ ] **Deploy to Cloudflare** — blocked: no `CLOUDFLARE_API_TOKEN` and
-  `wrangler` is unauthenticated (`wrangler login` is interactive). See
-  [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md).
-- [ ] **Cloudflare zone** — confirm `remindius.app` is an active zone in the
-  Sneat Cloudflare account, then attach it as a **Custom Domain** on the
-  `remindius` worker (`Zone:DNS:Edit`).
-- [ ] **CI secrets** — add `CLOUDFLARE_API_TOKEN` + `CLOUDFLARE_ACCOUNT_ID`
-  repository secrets so the **Deploy landings** GitHub Action can run.
-- [ ] **Google Analytics** — replace the `G-XXXXXXXXXX` placeholder in
-  `landings/src/layouts/BaseLayout.astro` (and the app `environment.ts`) with
-  `remindius.app`'s GA4 Measurement ID from `sneat-ops/data/ga-properties.json`.
-- [ ] **OG image** — add `landings/public/og.png` (referenced by `BaseLayout.astro`).
-- [ ] **Full app build** — run `pnpm install` (repo root) + `nx build remindius-app`;
-  only the Astro landing has been verified so far.
-- [ ] **Feature spec** — promote the idea into `backstage/spec/features/remindius/…`
-  (Responsibility Core: the object + `draft|active|snoozed|completed|cancelled|declined|expired`
-  state machine + acceptance criteria).
-- [ ] **First vertical slice** — create → assign-to-contact → mark-done,
-  persisted at `/spaces/{spaceID}/ext/remindius/…`, before wiring the shared
-  internal API for RenewOn / Debtus.
+- [ ] **Google Analytics** — create the `remindius.app` GA4 property, add it to
+  `sneat-ops/data/ga-properties.json`, and replace the `G-XXXXXXXXXX` placeholder
+  in `landings/src/layouts/BaseLayout.astro` (and the app `environment.ts`). GA is
+  inert until then. _(Needs GA Admin access — not doable from the repo.)_
+- [ ] **Persist the slice** — graduate `ReminderService` from in-memory to
+  dalgo at `/spaces/{spaceID}/ext/remindius/…` via a new `ext-remindius` backend,
+  behind the same method surface (the shared internal API for RenewOn / Debtus).
 
 ## Repo model
 
