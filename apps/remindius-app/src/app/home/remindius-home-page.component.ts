@@ -1,5 +1,7 @@
 import { Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import {
+  IonButton,
   IonButtons,
   IonContent,
   IonHeader,
@@ -23,6 +25,8 @@ import { SpaceService } from '@sneat/space-services';
     IonContent,
     IonButtons,
     IonMenuButton,
+    IonButton,
+    RouterLink,
     SpacesCardComponent,
   ],
   // SpaceService and UserRequiredFieldsService are @Injectable() (not
@@ -40,6 +44,9 @@ import { SpaceService } from '@sneat/space-services';
     </ion-header>
     <ion-content class="ion-padding">
       <sneat-spaces-card />
+      <ion-button expand="block" fill="outline" class="ion-margin-top" routerLink="/reminders">
+        ⏰ My reminders
+      </ion-button>
     </ion-content>
   `,
 })

@@ -24,6 +24,18 @@ export const appRoutes: Route[] = [
       import('./space/remindius-space.routes').then((m) => m.remindiusSpaceRoutes),
   },
   {
+    // First Remindius vertical slice: create → assign → mark-done reminders.
+    // Front-end/in-memory for now; graduates to a space-scoped, dalgo-persisted
+    // route (/space/:spaceType/:spaceID/reminders) once ext-remindius lands.
+    path: 'reminders',
+    loadComponent: () =>
+      import('./reminders/reminders-page.component').then(
+        (m) => m.RemindersPageComponent,
+      ),
+    canActivate: [AuthGuard],
+    data: { title: 'Reminders', authGuardPipe: () => redirectToLoginIfNotSignedIn },
+  },
+  {
     // sneat-auth-menu-item navigates here on sign-out; mirror sneat-app and
     // redirect to the login page (where the sign-in form is shown).
     path: 'signed-out',
