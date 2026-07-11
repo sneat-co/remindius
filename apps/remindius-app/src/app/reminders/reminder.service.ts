@@ -1,162 +1,84 @@
-import { Injectable, computed, signal } from '@angular/core';
+import { Injectable, inject } from '@angular/core';
 import {
-  Reminder,
-  ReminderStatus,
-  SourceProduct,
-  canTransition,
-} from './reminder';
+  Firestore as AngularFirestore,
+  collection,
+  collectionData,
+} from '@angular/fire/firestore';
+import { SneatApiService } from '@sneat/api';
+import { Observable } from 'rxjs';
+import { ReminderStatus } from './reminder';
+
+// A reminder as read from Firestore (the Go ReminderDbo shape) plus its doc ID.
+export interface IReminder {
+  id: string;
+  title: string;
+  description?: string;
+  status: ReminderStatus;
+  priority?: string;
+  assignedTo: string;
+  dueAt?: string;
+  sourceProduct?: string;
+  createdBy?: string;
+  observers?: string[];
+}
 
 export interface CreateReminderInput {
   title: string;
   description?: string;
   assignedTo?: string;
-  createdBy?: string;
   dueAt?: string;
-  priority?: Reminder['priority'];
-  sourceProduct?: SourceProduct;
-  observers?: string[];
+  priority?: string;
+  sourceProduct?: string;
 }
 
-// In-memory reminder store for the first vertical slice. It owns the lifecycle
-// state machine (reminder.ts) and demonstrates create → assign → snooze /
-// decline / delegate → mark-done end to end.
-//
-// The dalgo persistence layer now exists in the Go backend
-// (`backend/facade4remindius`: Create/MarkDone/Snooze/Wake/Decline/Cancel/
-// Delegate/GetReminder, storing at /spaces/{spaceID}/ext/remindius/reminders/…).
-// The remaining wiring is to swap the in-memory methods below for calls to that
-// backend (via its HTTP api + the @sneat/* data services) — the method surface
-// here is intentionally shaped to match. Provided at the reminders route.
+// Backend-connected reminder service. Mutations go through the Go facade API
+// (POST /v0/remindius/*, which validates + enforces space membership and owns
+// the lifecycle state machine); reads are a live Firestore subscription to the
+// per-space reminders collection the backend writes. Provided at the
+// space-scoped reminders route (needs a spaceID).
 @Injectable()
 export class ReminderService {
-  private readonly _reminders = signal<Reminder[]>(seed());
-  private seq = 100;
+  private readonly api = inject(SneatApiService);
+  private readonly afs = inject(AngularFirestore);
 
-  /** All reminders, newest first. */
-  readonly reminders = computed(() =>
-    [...this._reminders()].sort((a, b) => b.id.localeCompare(a.id)),
-  );
-
-  create(input: CreateReminderInput): Reminder {
-    const now = new Date().toISOString();
-    const createdBy = (input.createdBy ?? 'You').trim() || 'You';
-    const assignedTo = (input.assignedTo ?? createdBy).trim() || createdBy;
-    const reminder: Reminder = {
-      id: `r${++this.seq}`,
-      title: input.title.trim(),
-      description: input.description?.trim() || undefined,
-      createdBy,
-      assignedTo,
-      observers: input.observers ?? [],
-      dueAt: input.dueAt || undefined,
-      status: 'active',
-      priority: input.priority ?? 'normal',
-      sourceProduct: input.sourceProduct ?? 'manual',
-      privacy: 'private',
-      history: [{ at: now, actor: createdBy, from: 'draft', to: 'active' }],
-    };
-    this._reminders.update((rs) => [...rs, reminder]);
-    return reminder;
+  /** Live list of the space's reminders (newest-first ordering done in the page). */
+  watchReminders(spaceID: string): Observable<IReminder[]> {
+    const col = collection(this.afs, 'spaces', spaceID, 'ext', 'remindius', 'reminders');
+    return collectionData(col, { idField: 'id' }) as unknown as Observable<IReminder[]>;
   }
 
-  markDone(id: string, actor = 'You'): void {
-    this.transition(id, 'completed', actor);
+  create(spaceID: string, input: CreateReminderInput): Observable<{ id: string }> {
+    return this.api.post<{ id: string }>('remindius/create_reminder', {
+      spaceID,
+      ...input,
+    });
   }
 
-  snooze(id: string, actor = 'You'): void {
-    this.transition(id, 'snoozed', actor);
+  markDone(spaceID: string, reminderID: string): Observable<void> {
+    return this.api.post<void>('remindius/mark_done', { spaceID, reminderID });
   }
 
-  wake(id: string, actor = 'You'): void {
-    this.transition(id, 'active', actor);
+  snooze(spaceID: string, reminderID: string): Observable<void> {
+    return this.api.post<void>('remindius/snooze', { spaceID, reminderID });
   }
 
-  decline(id: string, actor = 'You'): void {
-    this.transition(id, 'declined', actor, "Can't do it");
+  wake(spaceID: string, reminderID: string): Observable<void> {
+    return this.api.post<void>('remindius/wake', { spaceID, reminderID });
   }
 
-  cancel(id: string, actor = 'You'): void {
-    this.transition(id, 'cancelled', actor);
+  decline(spaceID: string, reminderID: string): Observable<void> {
+    return this.api.post<void>('remindius/decline', { spaceID, reminderID });
   }
 
-  /** Ask someone else — reassign without leaving active/snoozed. */
-  delegate(id: string, toPerson: string, actor = 'You'): void {
-    const to = toPerson.trim();
-    if (!to) return;
-    this._reminders.update((rs) =>
-      rs.map((r) => {
-        if (r.id !== id) return r;
-        if (r.status !== 'active' && r.status !== 'snoozed') return r;
-        return {
-          ...r,
-          assignedTo: to,
-          history: [
-            ...r.history,
-            {
-              at: new Date().toISOString(),
-              actor,
-              from: r.status,
-              to: r.status,
-              note: `Delegated to ${to}`,
-            },
-          ],
-        };
-      }),
-    );
+  cancel(spaceID: string, reminderID: string): Observable<void> {
+    return this.api.post<void>('remindius/cancel', { spaceID, reminderID });
   }
 
-  /** Apply a lifecycle transition, rejecting illegal ones. */
-  private transition(
-    id: string,
-    to: ReminderStatus,
-    actor: string,
-    note?: string,
-  ): void {
-    this._reminders.update((rs) =>
-      rs.map((r) => {
-        if (r.id !== id) return r;
-        if (!canTransition(r.status, to)) return r; // illegal → no-op
-        return {
-          ...r,
-          status: to,
-          history: [
-            ...r.history,
-            { at: new Date().toISOString(), actor, from: r.status, to, note },
-          ],
-        };
-      }),
-    );
+  delegate(spaceID: string, reminderID: string, assignTo: string): Observable<void> {
+    return this.api.post<void>('remindius/delegate', {
+      spaceID,
+      reminderID,
+      assignTo,
+    });
   }
-}
-
-// A couple of illustrative reminders so the page isn't empty on first open.
-function seed(): Reminder[] {
-  const now = new Date().toISOString();
-  return [
-    {
-      id: 'r001',
-      title: 'Put the bins out',
-      createdBy: 'You',
-      assignedTo: 'Alex',
-      observers: [],
-      dueAt: 'Friday morning',
-      status: 'active',
-      priority: 'normal',
-      sourceProduct: 'manual',
-      privacy: 'private',
-      history: [{ at: now, actor: 'You', from: 'draft', to: 'active' }],
-    },
-    {
-      id: 'r002',
-      title: 'Gentle nudge: €25 from dinner',
-      createdBy: 'You',
-      assignedTo: 'Sam',
-      observers: [],
-      status: 'active',
-      priority: 'low',
-      sourceProduct: 'debtus',
-      privacy: 'private',
-      history: [{ at: now, actor: 'You', from: 'draft', to: 'active' }],
-    },
-  ];
 }

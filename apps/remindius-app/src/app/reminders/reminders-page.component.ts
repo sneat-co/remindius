@@ -1,10 +1,12 @@
 import { Component, inject } from '@angular/core';
+import { toSignal } from '@angular/core/rxjs-interop';
 import { FormsModule } from '@angular/forms';
+import { ActivatedRoute } from '@angular/router';
 import {
-  IonBackButton,
   IonBadge,
   IonButton,
   IonButtons,
+  IonBackButton,
   IonCard,
   IonCardContent,
   IonCardHeader,
@@ -19,14 +21,14 @@ import {
   IonTitle,
   IonToolbar,
 } from '@ionic/angular/standalone';
+import { Observable, of } from 'rxjs';
 import { STATUS_LABEL } from './reminder';
-import { ReminderService } from './reminder.service';
+import { IReminder, ReminderService } from './reminder.service';
 
-// First Remindius vertical slice: create → assign → snooze / decline / delegate
-// → mark-done, over the ReminderService in-memory store and the lifecycle state
-// machine (reminder.ts). Deliberately front-end only for now; the same actions
-// map onto the eventual shared internal API (CreateReminder/Assign/Complete/
-// Snooze/Delegate/…) once dalgo persistence lands. Reached at /reminders.
+// Space-scoped reminders page. Reads a live list from Firestore (the per-space
+// reminders the backend writes) and routes every mutation through the Go facade
+// API via ReminderService: create → assign → snooze / decline / delegate →
+// mark-done. Mounted under /space/:spaceType/:spaceID/reminders.
 @Component({
   selector: 'remindius-reminders-page',
   providers: [ReminderService],
@@ -54,14 +56,13 @@ import { ReminderService } from './reminder.service';
     <ion-header>
       <ion-toolbar>
         <ion-buttons slot="start">
-          <ion-back-button defaultHref="/" />
+          <ion-back-button defaultHref="./.." />
         </ion-buttons>
         <ion-title>Reminders</ion-title>
       </ion-toolbar>
     </ion-header>
 
     <ion-content class="ion-padding">
-      <!-- Create -->
       <ion-card>
         <ion-card-header>
           <ion-card-title>New reminder</ion-card-title>
@@ -91,7 +92,7 @@ import { ReminderService } from './reminder.service';
           <ion-button
             expand="block"
             class="ion-margin-top"
-            [disabled]="!title.trim()"
+            [disabled]="!title.trim() || !spaceID"
             (click)="add()"
           >
             Add reminder
@@ -99,29 +100,27 @@ import { ReminderService } from './reminder.service';
         </ion-card-content>
       </ion-card>
 
-      <!-- List -->
       <ion-list>
-        @for (r of svc.reminders(); track r.id) {
+        @for (r of reminders(); track r.id) {
           <ion-item>
             <ion-label class="ion-text-wrap">
               <h2>{{ r.title }}</h2>
               <p>
                 Assigned to <strong>{{ r.assignedTo }}</strong>
                 @if (r.dueAt) { · due {{ r.dueAt }} }
-                @if (r.sourceProduct !== 'manual') { · from {{ r.sourceProduct }} }
+                @if (r.sourceProduct && r.sourceProduct !== 'manual') { · from {{ r.sourceProduct }} }
               </p>
 
-              <!-- Actions by state -->
               @if (r.status === 'active' || r.status === 'snoozed') {
                 <div class="actions">
-                  <ion-button size="small" (click)="svc.markDone(r.id)">Mark done</ion-button>
+                  <ion-button size="small" (click)="markDone(r)">Mark done</ion-button>
                   @if (r.status === 'active') {
-                    <ion-button size="small" fill="outline" (click)="svc.snooze(r.id)">Snooze</ion-button>
+                    <ion-button size="small" fill="outline" (click)="snooze(r)">Snooze</ion-button>
                   } @else {
-                    <ion-button size="small" fill="outline" (click)="svc.wake(r.id)">Wake</ion-button>
+                    <ion-button size="small" fill="outline" (click)="wake(r)">Wake</ion-button>
                   }
-                  <ion-button size="small" fill="outline" color="medium" (click)="svc.decline(r.id)">Can't do it</ion-button>
-                  <ion-button size="small" fill="clear" (click)="askSomeoneElse(r.id)">Ask someone else</ion-button>
+                  <ion-button size="small" fill="outline" color="medium" (click)="decline(r)">Can't do it</ion-button>
+                  <ion-button size="small" fill="clear" (click)="askSomeoneElse(r)">Ask someone else</ion-button>
                 </div>
               } @else {
                 <ion-note>{{ label(r.status) }}</ion-note>
@@ -140,7 +139,19 @@ import { ReminderService } from './reminder.service';
   ],
 })
 export class RemindersPageComponent {
-  protected readonly svc = inject(ReminderService);
+  private readonly svc = inject(ReminderService);
+  private readonly route = inject(ActivatedRoute);
+
+  // spaceID lives on an ancestor route segment (space/:spaceType/:spaceID).
+  protected readonly spaceID =
+    this.route.pathFromRoot
+      .map((r) => r.snapshot.paramMap.get('spaceID'))
+      .find((v): v is string => !!v) ?? '';
+
+  protected readonly reminders = toSignal(
+    this.spaceID ? this.svc.watchReminders(this.spaceID) : of<IReminder[]>([]),
+    { initialValue: [] as IReminder[] },
+  );
 
   protected title = '';
   protected assignedTo = '';
@@ -148,20 +159,38 @@ export class RemindersPageComponent {
 
   protected add(): void {
     const title = this.title.trim();
-    if (!title) return;
-    this.svc.create({
-      title,
-      assignedTo: this.assignedTo.trim() || undefined,
-      dueAt: this.dueAt.trim() || undefined,
-    });
+    if (!title || !this.spaceID) return;
+    this.run(
+      this.svc.create(this.spaceID, {
+        title,
+        assignedTo: this.assignedTo.trim() || undefined,
+        dueAt: this.dueAt.trim() || undefined,
+      }),
+    );
     this.title = '';
     this.assignedTo = '';
     this.dueAt = '';
   }
 
-  protected askSomeoneElse(id: string): void {
+  protected markDone(r: IReminder): void {
+    this.run(this.svc.markDone(this.spaceID, r.id));
+  }
+  protected snooze(r: IReminder): void {
+    this.run(this.svc.snooze(this.spaceID, r.id));
+  }
+  protected wake(r: IReminder): void {
+    this.run(this.svc.wake(this.spaceID, r.id));
+  }
+  protected decline(r: IReminder): void {
+    this.run(this.svc.decline(this.spaceID, r.id));
+  }
+  protected askSomeoneElse(r: IReminder): void {
     const who = globalThis.prompt?.('Ask who instead?')?.trim();
-    if (who) this.svc.delegate(id, who);
+    if (who) this.run(this.svc.delegate(this.spaceID, r.id, who));
+  }
+
+  private run(obs: Observable<unknown>): void {
+    obs.subscribe({ error: (e) => console.error('remindius action failed', e) });
   }
 
   protected label(status: keyof typeof STATUS_LABEL): string {

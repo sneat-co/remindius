@@ -28,6 +28,16 @@ export const remindiusSpaceRoutes: Route[] = [
         pathMatch: 'full',
         redirectTo: 'lists',
       },
+      {
+        // Space-scoped reminders (create → assign → mark-done), backed by the
+        // Go facade API + a live Firestore read of this space's reminders.
+        path: 'reminders',
+        data: { title: 'Reminders' },
+        loadComponent: () =>
+          import('../reminders/reminders-page.component').then(
+            (m) => m.RemindersPageComponent,
+          ),
+      },
       ...remindiusRoutes,
     ],
   },
