@@ -41,6 +41,18 @@
     <ion-label>Lists</ion-label>
   </ion-item>
 
+  <!-- Reminders of the selected space. -->
+  <ion-item
+    tappable
+    [routerLink]="spacePageUrl('reminders')"
+    routerDirection="root"
+    [disabled]="$disabled()"
+    (click)="closeMenu()"
+  >
+    <ion-icon name="alarm-outline" slot="start" />
+    <ion-label>Reminders</ion-label>
+  </ion-item>
+
   @for (group of $listGroups(); track group.id) {
     @for (list of group.lists || []; track list.id) {
       <ion-item
