@@ -9,12 +9,17 @@ import (
 	"fmt"
 
 	"github.com/sneat-co/remindius/backend/dbo4remindius"
+	"github.com/sneat-co/sneat-go-core/coretypes"
 )
 
-// Callback action identifiers embedded in a nudge button's callback data, and
-// the bot callback command path a channel adapter routes to its handler.
+// The bot callback command path, the callback query params, and the action
+// identifiers embedded in a nudge button's callback data:
+// remind_nudge?space=<spaceID>&reminder=<reminderID>&action=done|snooze
 const (
 	CallbackPath   = "remind_nudge"
+	ParamSpace     = "space"
+	ParamReminder  = "reminder"
+	ParamAction    = "action"
 	ActionMarkDone = "done"
 	ActionSnooze   = "snooze"
 )
@@ -56,16 +61,21 @@ func BuildNudge(reminderID string, r *dbo4remindius.ReminderDbo) Nudge {
 		text += "\n" + r.Description
 	}
 
+	var spaceID coretypes.SpaceID
+	if len(r.SpaceIDs) > 0 {
+		spaceID = r.SpaceIDs[0]
+	}
 	nudge := Nudge{Text: text}
 	if !dbo4remindius.IsTerminalStatus(r.Status) {
 		nudge.Actions = []NudgeAction{
-			{Label: "✅ Mark done", CallbackData: callbackData(reminderID, ActionMarkDone)},
-			{Label: "😴 Snooze", CallbackData: callbackData(reminderID, ActionSnooze)},
+			{Label: "✅ Mark done", CallbackData: callbackData(spaceID, reminderID, ActionMarkDone)},
+			{Label: "😴 Snooze", CallbackData: callbackData(spaceID, reminderID, ActionSnooze)},
 		}
 	}
 	return nudge
 }
 
-func callbackData(reminderID, action string) string {
-	return fmt.Sprintf("%s?reminder=%s&action=%s", CallbackPath, reminderID, action)
+func callbackData(spaceID coretypes.SpaceID, reminderID, action string) string {
+	return fmt.Sprintf("%s?%s=%s&%s=%s&%s=%s",
+		CallbackPath, ParamSpace, spaceID, ParamReminder, reminderID, ParamAction, action)
 }

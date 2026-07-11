@@ -6,6 +6,7 @@ require (
 	github.com/dal-go/dalgo v0.62.10
 	github.com/sneat-co/sneat-core-modules v0.45.3
 	github.com/sneat-co/sneat-go-core v0.58.6
+	github.com/strongo/logus v0.4.1
 	github.com/strongo/random v0.0.1
 	github.com/strongo/strongoapp v0.31.42
 	github.com/strongo/validation v0.0.9
@@ -19,6 +20,5 @@ require (
 	github.com/strongo/analytics v0.2.5 // indirect
 	github.com/strongo/decimal v0.1.1 // indirect
 	github.com/strongo/delaying v0.2.2 // indirect
-	github.com/strongo/logus v0.4.1 // indirect
 	github.com/strongo/slice v0.3.5 // indirect
 )
