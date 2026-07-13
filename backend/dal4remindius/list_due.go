@@ -49,15 +49,36 @@ func ListDueReminderRefs(ctx context.Context, db dal.ReadSession, now time.Time,
 		if dbo.Due == nil || dbo.Due.Date == "" || dbo.Due.Date > today {
 			continue
 		}
-		// spaceID from the DBO's SpaceIDs (set at creation) — robust across
-		// Firestore (which preserves the full doc path) and the in-memory adapter
-		// (which flattens collection-group keys to the leaf). reminderID from the
-		// key's leaf id.
-		reminderID, _ := rec.Key().ID.(string)
-		if reminderID == "" || len(dbo.SpaceIDs) == 0 {
+		// spaceID and reminderID come straight from the result key chain
+		// /spaces/{spaceID}/ext/remindius/reminders/{reminderID}. Both Firestore
+		// and dalgo2memory (>= v0.62.12) preserve the full parent chain on
+		// collection-group query results, so no DBO-field fallback is needed.
+		key := rec.Key()
+		reminderID, _ := key.ID.(string)
+		spaceID := spaceIDFromReminderKey(key)
+		if reminderID == "" || spaceID == "" {
 			continue
 		}
-		refs = append(refs, ReminderRef{SpaceID: dbo.SpaceIDs[0], ReminderID: reminderID})
+		refs = append(refs, ReminderRef{SpaceID: spaceID, ReminderID: reminderID})
 	}
 	return refs, nil
+}
+
+// spaceIDFromReminderKey extracts the owning space id from a reminder key
+// /spaces/{spaceID}/ext/remindius/reminders/{reminderID}. It returns "" when the
+// key does not carry the expected parent chain (e.g. a spaceless system record).
+func spaceIDFromReminderKey(key *dal.Key) coretypes.SpaceID {
+	if key == nil {
+		return ""
+	}
+	extKey := key.Parent() // ext/remindius
+	if extKey == nil {
+		return ""
+	}
+	spaceKey := extKey.Parent() // spaces/{spaceID}
+	if spaceKey == nil {
+		return ""
+	}
+	spaceID, _ := spaceKey.ID.(string)
+	return coretypes.SpaceID(spaceID)
 }
