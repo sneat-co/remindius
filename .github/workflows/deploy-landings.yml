@@ -8,9 +8,19 @@ name: Deploy landings + app (Cloudflare)
 # Auth is org-level: CLOUDFLARE_API_TOKEN org secret + CLOUDFLARE_ACCOUNT_ID
 # org variable (an identifier, not a secret). No per-repo secrets needed.
 #
-# Remindius repo: manual dispatch only. In a repo generated from this
-# template, switch to `push: {branches: [main], paths: [landings/**, apps/**, libs/**]}`.
+# Remindius is a product repo (not the template), so it deploys automatically
+# on every push to main that touches the deployable surface, plus manual
+# dispatch for on-demand redeploys.
 on:
+  push:
+    branches: [main]
+    paths:
+      - landings/**
+      - apps/**
+      - libs/**
+      - package.json
+      - pnpm-lock.yaml
+      - .github/workflows/deploy-landings.yml
   workflow_dispatch:
 
 concurrency:
