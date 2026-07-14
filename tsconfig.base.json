@@ -15,14 +15,8 @@
     "skipDefaultLibCheck": true,
     "baseUrl": ".",
     "paths": {
-      "@sneat/extension-remindius-contract": [
-        "./libs/extensions/remindius/contract/src/index.ts"
-      ],
-      "@sneat/extension-remindius-shared": [
-        "./libs/extensions/remindius/shared/src/index.ts"
-      ],
-      "@sneat/extension-remindius-internal": [
-        "./libs/extensions/remindius/internal/src/index.ts"
+      "@sneat/extension-remindius": [
+        "./libs/extensions/remindius/runtime/src/index.ts"
       ]
     }
   },

@@ -9,7 +9,8 @@ import {
 } from '@sneat/app';
 import type { SneatApp } from '@sneat/core';
 import { authRoutes } from '@sneat/auth-ui';
-import { provideRemindiusInternal } from '@sneat/extension-remindius-internal';
+import { provideContactus } from '@sneat/extension-contactus';
+import { provideRemindius } from '@sneat/extension-remindius';
 import { App } from './app/app';
 import { appRoutes } from './app/app.routes';
 import { remindiusAppEnvironmentConfig } from './environments/environment';
@@ -27,8 +28,9 @@ bootstrapApplication(App, {
     // (Angular = last-provider-wins).
     { provide: SneatApiBaseUrl, useValue: 'https://api.sneat.cloud/v0/' },
     // Bind the template contract token (REMINDIUS_SERVICE) to its concrete
-    // implementation. The app is the composition root and may wire -internal.
-    ...provideRemindiusInternal(),
+    // implementation. The app is the composition root and may wire the runtime.
+    ...provideContactus(),
+    ...provideRemindius(),
     // `as SneatApp`: the template's placeholder appId isn't in @sneat/core's
     // SneatApp union yet. Remove the cast once @sneat/core allows any string
     // (or once the renamed app's id is registered).

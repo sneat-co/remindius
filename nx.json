@@ -93,11 +93,9 @@
   },
   "release": {
     "projects": [
-      "ext-remindius-contract",
-      "ext-remindius-internal",
-      "ext-remindius-shared"
+      "ext-remindius-runtime"
     ],
-    "projectsRelationship": "independent",
+    "projectsRelationship": "fixed",
     "docker": {
       "skipVersionActions": true
     },

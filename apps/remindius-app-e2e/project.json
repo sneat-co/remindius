@@ -9,7 +9,7 @@
   "// targets": "to see all targets run: nx show project remindius-app-e2e --web",
   "targets": {},
   "tags": [
-    "type:e2e",
-    "scope:remindius"
+    "domain:remindius",
+    "layer:e2e"
   ]
 }

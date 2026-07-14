@@ -5,8 +5,8 @@
   "prefix": "remindius",
   "sourceRoot": "apps/remindius-app/src",
   "tags": [
-    "type:app",
-    "scope:remindius"
+    "domain:remindius",
+    "layer:app"
   ],
   "targets": {
     "build": {
