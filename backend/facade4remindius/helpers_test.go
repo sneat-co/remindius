@@ -5,7 +5,6 @@ import (
 	"testing"
 	"time"
 
-	"github.com/sneat-co/sneat-go-core/sneatcoretesting"
 	"github.com/dal-go/dalgo/dal"
 	"github.com/sneat-co/remindius/backend/dto4remindius"
 	"github.com/sneat-co/sneat-core-modules/spaceus/dbo4spaceus"
@@ -13,6 +12,7 @@ import (
 	"github.com/sneat-co/sneat-go-core/coretypes"
 	"github.com/sneat-co/sneat-go-core/facade"
 	"github.com/sneat-co/sneat-go-core/models/dbmodels"
+	"github.com/sneat-co/sneat-go-core/sneatcoretesting"
 )
 
 const testSpaceID = coretypes.SpaceID("space1")
@@ -21,7 +21,7 @@ const testUserID = "user1"
 // newTestDBWithSpace builds an in-memory dalgo DB seeded with a single Space
 // (members = userIDs) and wires facade.GetSneatDB to it. The module space
 // worker reads this Space to enforce membership access.
-func newTestDBWithSpace(t *testing.T, spaceID coretypes.SpaceID, userIDs ...string) dal.DB {
+func newTestDBWithSpace(t *testing.T, spaceID coretypes.SpaceID, userIDs ...string) (context.Context, dal.DB) {
 	t.Helper()
 	db := sneatcoretesting.NewMemoryDB()
 	now := time.Now()
@@ -42,12 +42,11 @@ func newTestDBWithSpace(t *testing.T, spaceID coretypes.SpaceID, userIDs ...stri
 	}); err != nil {
 		t.Fatalf("failed to seed space: %v", err)
 	}
-	facade.GetSneatDB = func(context.Context) (dal.DB, error) { return db, nil }
-	return db
+	return facade.WithSneatDB(context.Background(), db), db
 }
 
-func userCtx(userID string) facade.ContextWithUser {
-	return facade.NewContextWithUserID(context.Background(), userID)
+func userCtx(ctx context.Context, userID string) facade.ContextWithUser {
+	return facade.NewContextWithUserID(ctx, userID)
 }
 
 func reminderRequest(spaceID coretypes.SpaceID, reminderID string) dto4remindius.ReminderRequest {
@@ -58,9 +57,9 @@ func reminderRequest(spaceID coretypes.SpaceID, reminderID string) dto4remindius
 }
 
 // createReminder is a test helper that creates a reminder and returns its ID.
-func createReminder(t *testing.T, actor string, req dto4remindius.CreateReminderRequest) string {
+func createReminder(t *testing.T, ctx context.Context, actor string, req dto4remindius.CreateReminderRequest) string {
 	t.Helper()
-	resp, err := CreateReminder(userCtx(actor), req)
+	resp, err := CreateReminder(userCtx(ctx, actor), req)
 	if err != nil {
 		t.Fatalf("CreateReminder failed: %v", err)
 	}
