@@ -19,11 +19,12 @@ const testSpaceID = coretypes.SpaceID("space1")
 const testUserID = "user1"
 
 // newTestDBWithSpace builds an in-memory dalgo DB seeded with a single Space
-// (members = userIDs) and wires facade.GetSneatDB to it. The module space
-// worker reads this Space to enforce membership access.
+// (members = userIDs) and installs it through the current core test fixture.
+// The fixture restores the injected DB getter during t.Cleanup; tests must not
+// depend on the removed facade.WithSneatDB context helper.
 func newTestDBWithSpace(t *testing.T, spaceID coretypes.SpaceID, userIDs ...string) (context.Context, dal.DB) {
 	t.Helper()
-	db := sneatcoretesting.NewMemoryDB()
+	db := sneatcoretesting.SetupMemoryDB(t)
 	now := time.Now()
 	space := dbo4spaceus.NewSpaceEntry(spaceID)
 	space.Data.Type = coretypes.SpaceTypeFamily
@@ -42,7 +43,7 @@ func newTestDBWithSpace(t *testing.T, spaceID coretypes.SpaceID, userIDs ...stri
 	}); err != nil {
 		t.Fatalf("failed to seed space: %v", err)
 	}
-	return facade.WithSneatDB(context.Background(), db), db
+	return context.Background(), db
 }
 
 func userCtx(ctx context.Context, userID string) facade.ContextWithUser {
