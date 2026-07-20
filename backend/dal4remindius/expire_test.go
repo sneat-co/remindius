@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/dal-go/dalgo/adapters/dalgo2memory"
+	"github.com/sneat-co/sneat-go-core/sneatcoretesting"
 	"github.com/dal-go/dalgo/dal"
 	"github.com/sneat-co/remindius/backend/dbo4remindius"
 	"github.com/sneat-co/sneat-go-core/coretypes"
@@ -13,7 +13,7 @@ import (
 
 func TestExpireReminderRecord(t *testing.T) {
 	ctx := context.Background()
-	db := dalgo2memory.NewDB()
+	db := sneatcoretesting.NewMemoryDB()
 	now := time.Now()
 
 	seed := func(id, status string) {
