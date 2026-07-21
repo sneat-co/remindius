@@ -12,6 +12,18 @@ Sneat platform (`sneat-go-core`, `sneat-core-modules/spaceus`) and
 [DALgo](https://dalgo.io), following the same space-module pattern as
 `listus/backend` and `contactus/backend`.
 
+## Ownership boundary
+
+`remindius/backend` owns the Remindius HTTP API, DTOs, DAL/DBOs, facade and
+application workflows (including the due sweep and neutral notification port).
+`sneat-bots/extensions/remindius` owns Telegram presentation and future bot
+callbacks/commands. `sneat-go` is limited to executable registration plus
+narrow host adapters for channel transport and contact/identity resolution.
+
+The backend does not import another extension implementation. Bot code consumes
+only the `notify4remindius` port and bot-framework APIs; it must not access a
+Remindius DAL/DBO or import Sneat-Go.
+
 > **Naming note:** the *implementation* backend lives at `<id>/backend`
 > (here, `remindius/backend`), matching every other Sneat extension. `ext-<id>`
 > is reserved for the thin, public extension-definition/contract repo.
@@ -93,13 +105,10 @@ go test ./...
   (`remind_nudge?reminder=<id>&action=…`); a `MessageSender` port
   (`SetSender`/`Sender`) lets sneat-go wire a real channel adapter. The core
   module stays free of any bot framework. Tested.
-- **Remaining (in sneat-go, needs bot/identity decisions):** the Telegram
-  adapter (`tgbotapi` + `botsettings`) implementing `MessageSender`; the
-  responsible-person → Telegram chat **linking** (the crux — how a reminder
-  reaches a contact on Telegram); the Mark done / Snooze **callback commands**;
-  and the **cron sweep** (`/cron/…`) that enumerates due reminders → runs
-  `ExpireIfOverdue` + sends nudges. `ExpireIfOverdue` and `notify4remindius`
-  are left untagged until this caller ships.
+- **Extracted bot view ✅** — Telegram inline-keyboard rendering now lives in
+  `sneat-bots/extensions/remindius/notify4remindiusview`. Sneat-Go retains only
+  channel transport and recipient resolution. The responsible-person → Telegram
+  chat linking and Mark done / Snooze callback commands remain product follow-ups.
 
 ## Remaining follow-ups
 

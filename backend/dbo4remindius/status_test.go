@@ -46,3 +46,22 @@ func TestIsTerminalStatus(t *testing.T) {
 		}
 	}
 }
+
+func TestIsKnownStatus(t *testing.T) {
+	for _, status := range []ReminderStatus{
+		StatusDraft,
+		StatusActive,
+		StatusSnoozed,
+		StatusCompleted,
+		StatusCancelled,
+		StatusDeclined,
+		StatusExpired,
+	} {
+		if !IsKnownStatus(status) {
+			t.Errorf("IsKnownStatus(%q) = false", status)
+		}
+	}
+	if IsKnownStatus("unknown") {
+		t.Error("IsKnownStatus(unknown) = true")
+	}
+}

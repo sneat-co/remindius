@@ -14,19 +14,11 @@ require (
 
 require (
 	github.com/RoaringBitmap/roaring/v2 v2.21.0 // indirect
-	github.com/alexsergivan/transliterator v1.0.1 // indirect
 	github.com/bits-and-blooms/bitset v1.24.4 // indirect
-	github.com/bots-go-framework/bots-fw-store v0.10.5 // indirect
 	github.com/crediterra/money v0.3.1 // indirect
-	github.com/gosimple/slug v1.15.0 // indirect
-	github.com/gosimple/unidecode v1.0.1 // indirect
 	github.com/mschoch/smat v0.2.0 // indirect
-	github.com/sneat-co/ext-contactus/backend v0.1.2 // indirect
-	github.com/sneat-co/sneat-translations v0.9.0 // indirect
 	github.com/strongo/analytics v0.2.5 // indirect
 	github.com/strongo/decimal v0.1.1 // indirect
 	github.com/strongo/delaying v0.2.3 // indirect
-	github.com/strongo/i18n v0.8.13 // indirect
 	github.com/strongo/slice v0.3.5 // indirect
-	golang.org/x/crypto v0.53.0 // indirect
 )
