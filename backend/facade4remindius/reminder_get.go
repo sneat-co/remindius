@@ -10,7 +10,7 @@ import (
 )
 
 // GetReminder returns a reminder record. Space membership is enforced by the
-// module space worker; a not-found error (dal.IsNotFound) is returned if absent.
+// module space worker; a not-found error (record.IsNotFound) is returned if absent.
 func GetReminder(ctx facade.ContextWithUser, request dto4remindius.ReminderRequest) (reminder dal4remindius.ReminderEntry, err error) {
 	if err = request.Validate(); err != nil {
 		return

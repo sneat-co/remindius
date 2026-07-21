@@ -2,7 +2,7 @@ package dal4remindius
 
 import (
 	"github.com/dal-go/dalgo/dal"
-	"github.com/dal-go/dalgo/update"
+	"github.com/dal-go/record/update"
 	"github.com/sneat-co/remindius/backend/const4remindius"
 	"github.com/sneat-co/remindius/backend/dbo4remindius"
 	"github.com/sneat-co/remindius/backend/dto4remindius"

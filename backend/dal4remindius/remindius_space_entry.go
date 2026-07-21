@@ -1,7 +1,7 @@
 package dal4remindius
 
 import (
-	"github.com/dal-go/dalgo/record"
+	"github.com/dal-go/record"
 	"github.com/sneat-co/remindius/backend/dbo4remindius"
 )
 

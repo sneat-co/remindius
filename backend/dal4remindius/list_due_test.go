@@ -5,10 +5,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/sneat-co/sneat-go-core/sneatcoretesting"
 	"github.com/dal-go/dalgo/dal"
+	"github.com/dal-go/record"
 	"github.com/sneat-co/remindius/backend/dbo4remindius"
 	"github.com/sneat-co/sneat-go-core/coretypes"
+	"github.com/sneat-co/sneat-go-core/sneatcoretesting"
 )
 
 func TestListDueReminderRefs(t *testing.T) {
@@ -80,7 +81,7 @@ func seedWithSpaceIDs(t *testing.T, ctx context.Context, db dal.DB, spaceID core
 	}
 	key := NewReminderKey(spaceID, id)
 	if err := db.RunReadwriteTransaction(ctx, func(ctx context.Context, tx dal.ReadwriteTransaction) error {
-		return tx.Set(ctx, dal.NewRecordWithData(key, dbo))
+		return tx.Set(ctx, record.NewRecordWithData(key, dbo))
 	}); err != nil {
 		t.Fatalf("seed %s: %v", id, err)
 	}
