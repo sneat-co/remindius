@@ -6,6 +6,7 @@ import (
 	"time"
 
 	"github.com/dal-go/dalgo/dal"
+	"github.com/dal-go/record"
 	"github.com/sneat-co/remindius/backend/dbo4remindius"
 	"github.com/sneat-co/sneat-go-core/coretypes"
 )
@@ -25,11 +26,11 @@ func ListDueReminderRefs(ctx context.Context, db dal.ReadSession, now time.Time,
 	q := dal.From(dal.NewRootCollectionRef(dbo4remindius.RemindersCollection, "")).
 		NewQuery().
 		Limit(limit).
-		SelectIntoRecord(func() dal.Record {
+		SelectIntoRecord(func() record.Record {
 			// SetError(nil) marks the record ready: dalgo2memory reads record data
 			// before retrieval, and would otherwise panic on access.
-			return dal.NewRecordWithData(
-				dal.NewIncompleteKey(dbo4remindius.RemindersCollection, reflect.String, nil),
+			return record.NewRecordWithData(
+				record.NewIncompleteKey(dbo4remindius.RemindersCollection, reflect.String, nil),
 				new(dbo4remindius.ReminderDbo),
 			).SetError(nil)
 		})
@@ -67,7 +68,7 @@ func ListDueReminderRefs(ctx context.Context, db dal.ReadSession, now time.Time,
 // spaceIDFromReminderKey extracts the owning space id from a reminder key
 // /spaces/{spaceID}/ext/remindius/reminders/{reminderID}. It returns "" when the
 // key does not carry the expected parent chain (e.g. a spaceless system record).
-func spaceIDFromReminderKey(key *dal.Key) coretypes.SpaceID {
+func spaceIDFromReminderKey(key *record.Key) coretypes.SpaceID {
 	if key == nil {
 		return ""
 	}

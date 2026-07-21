@@ -6,7 +6,8 @@ import (
 	"time"
 
 	"github.com/dal-go/dalgo/dal"
-	"github.com/dal-go/dalgo/update"
+	"github.com/dal-go/record"
+	"github.com/dal-go/record/update"
 	"github.com/sneat-co/remindius/backend/const4remindius"
 	"github.com/sneat-co/remindius/backend/dal4remindius"
 	"github.com/sneat-co/remindius/backend/dbo4remindius"
@@ -90,7 +91,7 @@ func CreateReminder(ctx facade.ContextWithUser, request dto4remindius.CreateRemi
 			}
 
 			reminderKey := dal4remindius.NewReminderKey(request.SpaceID, reminderID)
-			if err = tx.Insert(ctx, dal.NewRecordWithData(reminderKey, &reminderDbo)); err != nil {
+			if err = tx.Insert(ctx, record.NewRecordWithData(reminderKey, &reminderDbo)); err != nil {
 				return fmt.Errorf("failed to insert reminder record: %w", err)
 			}
 
