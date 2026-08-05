@@ -22,6 +22,7 @@ func TestExpireReminderRecord(t *testing.T) {
 		entry.Data.Title = id
 		entry.Data.AssignedTo = "x"
 		entry.Data.SpaceIDs = []coretypes.SpaceID{"spaceA"}
+		entry.Data.UserIDs = []string{"x"}
 		if err := db.RunReadwriteTransaction(ctx, func(ctx context.Context, tx dal.ReadwriteTransaction) error {
 			return tx.Set(ctx, entry.Record)
 		}); err != nil {

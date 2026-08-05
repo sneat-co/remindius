@@ -76,6 +76,7 @@ func seedWithSpaceIDs(t *testing.T, ctx context.Context, db dal.DB, spaceID core
 		ReminderBase: dbo4remindius.ReminderBase{Title: id, Status: status, AssignedTo: "someone"},
 	}
 	dbo.SpaceIDs = spaceIDs
+	dbo.UserIDs = []string{"someone"}
 	if dueDate != "" {
 		dbo.Due = &dbo4remindius.DueSpec{Date: dueDate}
 	}
