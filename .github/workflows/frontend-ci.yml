@@ -1,0 +1,28 @@
+name: Remindius frontend CI
+
+# backend-ci.yml already gates the Go backend/ on pull_request, but nothing
+# checked the Angular/Nx frontend (repo root) before this — a green PR never
+# meant the frontend built. This is a separate file, not folded into
+# backend-ci.yml, so the two stay independently triggerable (this one is
+# unscoped by path; backend-ci.yml keeps its own backend/** path filter) and
+# read as a clearly distinct, matched pair in the checks list.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: remindius-frontend-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  nx:
+    name: lint · test · build
+    uses: sneat-co/cicd/.github/workflows/nx-ci.yml@main
+    with:
+      working-directory: "."
+      targets: "lint test build"
