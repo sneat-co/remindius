@@ -8,7 +8,7 @@ require (
 	github.com/sneat-co/sneat-go-core v0.63.0
 	github.com/strongo/logus v0.4.1
 	github.com/strongo/random v0.0.1
-	github.com/strongo/strongoapp v0.31.50
+	github.com/strongo/strongoapp v0.31.51
 	github.com/strongo/validation v0.0.10
 )
 
