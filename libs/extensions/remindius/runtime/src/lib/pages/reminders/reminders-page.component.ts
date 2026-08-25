@@ -22,7 +22,7 @@ import {
   IonSpinner,
   IonTitle,
   IonToolbar,
-} from '@ionic/angular/standalone';
+} from '@ionic/angular';
 import { Observable } from 'rxjs';
 import { STATUS_LABEL } from './reminder';
 import { IDue, IReminder, ReminderService } from './reminder.service';
