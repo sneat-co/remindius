@@ -25,7 +25,7 @@ import {
   IonTitle,
   IonToolbar,
   ModalController,
-} from '@ionic/angular/standalone';
+} from '@ionic/angular';
 import { IListInfo, ListType } from '@sneat/extension-remindius-contract';
 import { ErrorLogger, IErrorLogger } from '@sneat/core';
 
