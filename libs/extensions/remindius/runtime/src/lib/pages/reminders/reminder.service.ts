@@ -1,9 +1,12 @@
 import { Injectable, inject } from '@angular/core';
 import {
-  Firestore as AngularFirestore,
+  Firestore,
+  CollectionReference,
+  DocumentData,
+  Query,
   collection,
-  collectionData,
-} from '@angular/fire/firestore';
+  onSnapshot,
+} from 'firebase/firestore';
 import { SneatApiService } from '@sneat/api';
 import { Observable } from 'rxjs';
 import { ReminderStatus } from './reminder';
@@ -40,6 +43,29 @@ export interface CreateReminderInput {
   sourceProduct?: string;
 }
 
+// The modular `firebase/firestore` SDK has no `collectionData` observable wrapper
+// (those were rxfire helpers the old Angular Firebase integration re-exported), so this
+// reimplements the same idField-merging behavior directly on top of `onSnapshot` —
+// mirroring the pattern @sneat/api's own SneatFirestoreService uses.
+function watchCollectionData<T>(
+  ref: Query<DocumentData> | CollectionReference<DocumentData>,
+  idField: string,
+): Observable<T[]> {
+  return new Observable<T[]>((subscriber) => {
+    return onSnapshot(
+      ref,
+      (snapshot) => {
+        subscriber.next(
+          snapshot.docs.map(
+            (d) => ({ ...(d.data() as object), [idField]: d.id }) as T,
+          ),
+        );
+      },
+      (err) => subscriber.error(err),
+    );
+  });
+}
+
 // Backend-connected reminder service. Mutations go through the Go facade API
 // (POST /v0/remindius/*, which validates + enforces space membership and owns
 // the lifecycle state machine); reads are a live Firestore subscription to the
@@ -48,12 +74,12 @@ export interface CreateReminderInput {
 @Injectable()
 export class ReminderService {
   private readonly api = inject(SneatApiService);
-  private readonly afs = inject(AngularFirestore);
+  private readonly afs = inject(Firestore);
 
   /** Live list of the space's reminders (newest-first ordering done in the page). */
   watchReminders(spaceID: string): Observable<IReminder[]> {
     const col = collection(this.afs, 'spaces', spaceID, 'ext', 'remindius', 'reminders');
-    return collectionData(col, { idField: 'id' }) as unknown as Observable<IReminder[]>;
+    return watchCollectionData<IReminder>(col, 'id');
   }
 
   create(spaceID: string, input: CreateReminderInput): Observable<{ id: string }> {
