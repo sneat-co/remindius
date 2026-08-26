@@ -52,6 +52,12 @@ func applyTransition(ctx facade.ContextWithUser, request dto4remindius.ReminderR
 				return fmt.Errorf("illegal transition %q -> %q for reminder %s", from, to, params.Reminder.ID)
 			}
 
+			// Read everything before any writes: Firestore (and the Firestore-
+			// faithful in-memory adapter) refuses a transaction read that
+			// follows a buffered write, so the best-effort space-brief lookup
+			// must happen before tx.Set() below (collect-then-apply).
+			getRecordsErr := params.GetRecords(ctx, tx)
+
 			now := time.Now()
 			userID := ctx.User().GetUserID()
 			data.Status = to
@@ -68,7 +74,7 @@ func applyTransition(ctx facade.ContextWithUser, request dto4remindius.ReminderR
 				return fmt.Errorf("failed to write reminder record: %w", err)
 			}
 			// Best-effort keep the denormalised space brief in sync.
-			if err = params.GetRecords(ctx, tx); err == nil {
+			if getRecordsErr == nil {
 				if brief := params.SpaceModuleEntry.Data.Reminders[params.Reminder.ID]; brief != nil {
 					brief.Status = to
 					params.AddSpaceModuleUpdates(
