@@ -5,11 +5,9 @@ import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import GoogleAnalytics from "../components/GoogleAnalytics.astro";
 
-// TODO(copy): set your landing's own GA4 Measurement ID. Look it up (or add a
-// new property) in sneat-ops/data/ga-properties.json, keyed by this landing's
-// domain. Until you replace the G-XXXXXXXXXX placeholder below, GA is inert —
-// it loads no tag and records nothing.
-const GA_MEASUREMENT_ID = "G-XXXXXXXXXX";
+// GA4 Measurement ID for remindius.app — property 554085521 in the Sneat account
+// (134258358), registered in sneat-ops/data/ga-properties.json.
+const GA_MEASUREMENT_ID: string = "G-8CJ1S9DWD7";
 
 interface Props {
   title?: string;
