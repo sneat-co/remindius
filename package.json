@@ -4,7 +4,7 @@
   "license": "MIT",
   "scripts": {},
   "private": true,
-  "packageManager": "pnpm@11.28.3",
+  "packageManager": "pnpm@11.28.4",
   "dependencies": {
     "@angular-devkit/build-angular": "22.2.1",
     "@angular/animations": "22.2.1",
