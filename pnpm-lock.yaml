@@ -7,16 +7,16 @@ settings:
 overrides:
   '@angular/platform-server': 22.2.1
   '@angular/platform-browser-dynamic': 22.2.1
-  '@sneat/api-firebase-auth': 0.27.29
-  '@sneat/api-public': 0.27.29
-  '@sneat/app-auth': 0.27.29
-  '@sneat/app-ionic': 0.27.29
-  '@sneat/app-public': 0.27.29
-  '@sneat/core-public': 0.27.29
+  '@sneat/api-firebase-auth': 0.27.30
+  '@sneat/api-public': 0.27.30
+  '@sneat/app-auth': 0.27.30
+  '@sneat/app-ionic': 0.27.30
+  '@sneat/app-public': 0.27.30
+  '@sneat/core-public': 0.27.30
   '@sneat/extension-calendarius-internal': 0.27.2
   '@sneat/extension-calendarius-shared': 0.27.2
-  '@sneat/space-nav-ionic': 0.27.29
-  '@sneat/space-nav-router': 0.27.29
+  '@sneat/space-nav-ionic': 0.27.30
+  '@sneat/space-nav-router': 0.27.30
   '@angular/compiler': 22.2.1
   '@angular-devkit/core': 22.2.1
   '@angular-devkit/schematics': 22.2.1
@@ -28,23 +28,23 @@ overrides:
   '@angular/router': 22.2.1
   '@ionic/angular': 9.0.6
   '@ionic/core': 9.0.6
-  '@sneat/api': 0.27.29
-  '@sneat/app': 0.27.29
-  '@sneat/auth-core': 0.27.29
-  '@sneat/auth-models': 0.27.29
-  '@sneat/auth-ui': 0.27.29
-  '@sneat/components': 0.27.29
-  '@sneat/core': 0.27.29
-  '@sneat/data': 0.27.29
-  '@sneat/datagrid': 0.27.29
-  '@sneat/dto': 0.27.29
-  '@sneat/grid': 0.27.29
-  '@sneat/logging': 0.27.29
-  '@sneat/space-components': 0.27.29
-  '@sneat/space-models': 0.27.29
-  '@sneat/space-services': 0.27.29
-  '@sneat/ui': 0.27.29
-  '@sneat/wizard': 0.27.29
+  '@sneat/api': 0.27.30
+  '@sneat/app': 0.27.30
+  '@sneat/auth-core': 0.27.30
+  '@sneat/auth-models': 0.27.30
+  '@sneat/auth-ui': 0.27.30
+  '@sneat/components': 0.27.30
+  '@sneat/core': 0.27.30
+  '@sneat/data': 0.27.30
+  '@sneat/datagrid': 0.27.30
+  '@sneat/dto': 0.27.30
+  '@sneat/grid': 0.27.30
+  '@sneat/logging': 0.27.30
+  '@sneat/space-components': 0.27.30
+  '@sneat/space-models': 0.27.30
+  '@sneat/space-services': 0.27.30
+  '@sneat/ui': 0.27.30
+  '@sneat/wizard': 0.27.30
   '@sneat/extension-contactus-contract': ^0.12.2
   '@sneat/extension-calendarius-contract': 0.27.8
 
@@ -95,47 +95,47 @@ importers:
         specifier: 9.0.6
         version: 9.0.6
       '@sneat/api':
-        specifier: 0.27.29
-        version: 0.27.29(6a23581084c476b32a9860ec484ec450)
+        specifier: 0.27.30
+        version: 0.27.30(73c8940ac2e5a4af941a8035c0e1ddfa)
       '@sneat/api-firebase-auth':
-        specifier: 0.27.29
-        version: 0.27.29(7479d083c2291c4bb8112f9496f4a27f)
+        specifier: 0.27.30
+        version: 0.27.30(da515b6556b5c1adfd66e65a1a0d2fd6)
       '@sneat/app':
-        specifier: 0.27.29
-        version: 0.27.29(5c1f3c8d9175f8a63d73767b16a8ca81)
+        specifier: 0.27.30
+        version: 0.27.30(28b3daac230cf5d843d6a1ba1772fd45)
       '@sneat/app-auth':
-        specifier: 0.27.29
-        version: 0.27.29(d4b26f5a34d2577ac5c7c690d7d0973b)
+        specifier: 0.27.30
+        version: 0.27.30(a26cace170776019477653ca29e06625)
       '@sneat/app-ionic':
-        specifier: 0.27.29
-        version: 0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))
+        specifier: 0.27.30
+        version: 0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))
       '@sneat/app-public':
-        specifier: 0.27.29
-        version: 0.27.29(463001afaf337e7e2a6303b64773cf16)
+        specifier: 0.27.30
+        version: 0.27.30(67e8087e31258ed35a60a67db539f748)
       '@sneat/auth-core':
-        specifier: 0.27.29
-        version: 0.27.29(8c1cf709db130ff6f85c4acd27cc92df)
+        specifier: 0.27.30
+        version: 0.27.30(818192667d7759fc4e7b256d3e775a4b)
       '@sneat/auth-models':
-        specifier: 0.27.29
-        version: 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/extension-media-contract@0.1.1)
+        specifier: 0.27.30
+        version: 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/extension-media-contract@0.1.1)
       '@sneat/auth-ui':
-        specifier: 0.27.29
-        version: 0.27.29(4e14e78714f727576f916babb5f6ac90)
+        specifier: 0.27.30
+        version: 0.27.30(63c2162294130ce01e0315b718bc76f9)
       '@sneat/components':
-        specifier: 0.27.29
-        version: 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))
+        specifier: 0.27.30
+        version: 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))
       '@sneat/core':
-        specifier: 0.27.29
-        version: 0.27.29(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
+        specifier: 0.27.30
+        version: 0.27.30(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
       '@sneat/data':
-        specifier: 0.27.29
-        version: 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
+        specifier: 0.27.30
+        version: 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
       '@sneat/datagrid':
-        specifier: 0.27.29
-        version: 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
+        specifier: 0.27.30
+        version: 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
       '@sneat/dto':
-        specifier: 0.27.29
-        version: 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
+        specifier: 0.27.30
+        version: 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
       '@sneat/ext-assetus-components':
         specifier: 0.11.0
         version: 0.11.0(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))
@@ -144,25 +144,25 @@ importers:
         version: 0.27.8(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
       '@sneat/extension-contactus':
         specifier: ^0.14.1
-        version: 0.14.20(d9a6ffee99753249aaf957c79b3418fd)
+        version: 0.14.20(b969c420f11614bd9083233096a03126)
       '@sneat/extension-contactus-contract':
         specifier: ^0.12.2
-        version: 0.12.11(91a4895e0421369ca3fbbe77838f0d84)
+        version: 0.12.11(c53e07ae11aa2a1bbbb1e6e371bb25dd)
       '@sneat/extension-contactus-ui':
         specifier: ^0.14.1
-        version: 0.14.20(a9de07e15f0d721d2e2bea7066ca94f9)
+        version: 0.14.20(d98b44cde252ff428124e97757c386b3)
       '@sneat/extension-remindius':
         specifier: workspace:*
         version: link:libs/extensions/remindius/runtime
       '@sneat/extension-remindius-contract':
         specifier: ^0.2.1
-        version: 0.2.3(137cd6facdcf9017e2c1ea844560473a)
+        version: 0.2.3(c7cc7c160145d01c42ab2b1c8b281262)
       '@sneat/grid':
-        specifier: 0.27.29
-        version: 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
+        specifier: 0.27.30
+        version: 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
       '@sneat/logging':
-        specifier: 0.27.29
-        version: 0.27.29(5dbb86da5d0b34bdcf58afe98723fbbc)
+        specifier: 0.27.30
+        version: 0.27.30(3497db9a14d5a88070bc41ad0ff46cf5)
       '@sneat/mod-assetus-core':
         specifier: 0.11.0
         version: 0.11.0(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
@@ -170,20 +170,20 @@ importers:
         specifier: 0.0.4
         version: 0.0.4(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
       '@sneat/space-components':
-        specifier: 0.27.29
-        version: 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))
+        specifier: 0.27.30
+        version: 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))
       '@sneat/space-models':
-        specifier: 0.27.29
-        version: 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
+        specifier: 0.27.30
+        version: 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
       '@sneat/space-services':
-        specifier: 0.27.29
-        version: 0.27.29(8b5e2cf2255065d9361e98dad508df84)
+        specifier: 0.27.30
+        version: 0.27.30(5a962aabf496710a6546c58cf63d9789)
       '@sneat/ui':
-        specifier: 0.27.29
-        version: 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/logging@0.27.29(5dbb86da5d0b34bdcf58afe98723fbbc))
+        specifier: 0.27.30
+        version: 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/logging@0.27.30(3497db9a14d5a88070bc41ad0ff46cf5))
       '@sneat/wizard':
-        specifier: 0.27.29
-        version: 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
+        specifier: 0.27.30
+        version: 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
       '@sneat/wormhole':
         specifier: ^0.0.6
         version: 0.0.6(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
@@ -393,44 +393,44 @@ importers:
         specifier: 9.0.6
         version: 9.0.6
       '@sneat/api':
-        specifier: 0.27.29
-        version: 0.27.29(6a23581084c476b32a9860ec484ec450)
+        specifier: 0.27.30
+        version: 0.27.30(73c8940ac2e5a4af941a8035c0e1ddfa)
       '@sneat/auth-core':
-        specifier: 0.27.29
-        version: 0.27.29(8c1cf709db130ff6f85c4acd27cc92df)
+        specifier: 0.27.30
+        version: 0.27.30(818192667d7759fc4e7b256d3e775a4b)
       '@sneat/auth-models':
-        specifier: 0.27.29
-        version: 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/extension-media-contract@0.1.1)
+        specifier: 0.27.30
+        version: 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/extension-media-contract@0.1.1)
       '@sneat/auth-ui':
-        specifier: 0.27.29
-        version: 0.27.29(4e14e78714f727576f916babb5f6ac90)
+        specifier: 0.27.30
+        version: 0.27.30(63c2162294130ce01e0315b718bc76f9)
       '@sneat/core':
-        specifier: 0.27.29
-        version: 0.27.29(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
+        specifier: 0.27.30
+        version: 0.27.30(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
       '@sneat/dto':
-        specifier: 0.27.29
-        version: 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
+        specifier: 0.27.30
+        version: 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
       '@sneat/extension-contactus-ui':
         specifier: ^0.14.0
-        version: 0.14.20(a9de07e15f0d721d2e2bea7066ca94f9)
+        version: 0.14.20(d98b44cde252ff428124e97757c386b3)
       '@sneat/extension-remindius-contract':
         specifier: ^0.2.0
-        version: 0.2.3(137cd6facdcf9017e2c1ea844560473a)
+        version: 0.2.3(c7cc7c160145d01c42ab2b1c8b281262)
       '@sneat/random':
         specifier: ^0.0.4
         version: 0.0.4(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
       '@sneat/space-components':
-        specifier: 0.27.29
-        version: 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))
+        specifier: 0.27.30
+        version: 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))
       '@sneat/space-models':
-        specifier: 0.27.29
-        version: 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
+        specifier: 0.27.30
+        version: 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
       '@sneat/space-services':
-        specifier: 0.27.29
-        version: 0.27.29(8b5e2cf2255065d9361e98dad508df84)
+        specifier: 0.27.30
+        version: 0.27.30(5a962aabf496710a6546c58cf63d9789)
       '@sneat/ui':
-        specifier: 0.27.29
-        version: 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/logging@0.27.29(5dbb86da5d0b34bdcf58afe98723fbbc))
+        specifier: 0.27.30
+        version: 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/logging@0.27.30(3497db9a14d5a88070bc41ad0ff46cf5))
       firebase:
         specifier: '*'
         version: 12.19.0
@@ -4618,70 +4618,70 @@ packages:
   '@sinonjs/fake-timers@15.4.0':
     resolution: {integrity: sha512-DsG+8/LscQIQg68J6Ef3dv10u6nVyetYn923s3/sus5eaGfTo1of5WMZSLf0UJc9KDuKPilPH0UDJCjvNbDNCA==}
 
-  '@sneat/api-firebase-auth@0.27.29':
-    resolution: {integrity: sha512-bVqnABYsapyLCHm//yQ6Jelwiq5i+MkNKqOyZd21kbibgn5cx3SlruwWwlco0jkwHPd6olOU+50EP+jBb4hkZA==}
+  '@sneat/api-firebase-auth@0.27.30':
+    resolution: {integrity: sha512-BaeQeLzLhQzSlAjfhErQ9DjAd5vB2ywMoY02UnUvFLWm6DzTMjuwVZyMzHzxlcNFODCczFl8vPmbv/hLThPJnw==}
     peerDependencies:
       '@angular/common': 22.2.1
       '@angular/core': 22.2.1
-      '@sneat/api-public': 0.27.29
-      '@sneat/core': 0.27.29
+      '@sneat/api-public': 0.27.30
+      '@sneat/core': 0.27.30
       firebase: '*'
 
-  '@sneat/api-public@0.27.29':
-    resolution: {integrity: sha512-QMIMdpxIvt38eFbGCIWkDg0wHvDD6aKSoOELecV0kNC3H/4peDnm92m2cqakix8lrSQoGDUrntPtf51MhvAaaA==}
+  '@sneat/api-public@0.27.30':
+    resolution: {integrity: sha512-Jnep2zVVDhnS9P3EH8Sfd9IuEzk+vtbMi+qK+Vp4CPqocGCs7/uJUaGlNNWVWFjyZFIYbAIKRbGlZJl7Y87S/Q==}
     peerDependencies:
       '@angular/common': 22.2.1
       '@angular/core': 22.2.1
-      '@sneat/core-public': 0.27.29
+      '@sneat/core-public': 0.27.30
       rxjs: '>=7.8.0'
 
-  '@sneat/api@0.27.29':
-    resolution: {integrity: sha512-S7rgrlwvPsoysGbuC3oJO8GLRebicWJnsj63moEnEqo7xO1jauqkt3amSkimERfQUJUhtzORqxGV+2O+iGjMzQ==}
+  '@sneat/api@0.27.30':
+    resolution: {integrity: sha512-K3Lzo8PFikx+vPdz+Z97s5K4Y7aEQhwWoCaK8uV4SyWPGepvgE/rP1IZkCHMGtSuXRl1P0VrMaeJq3CFipkcdg==}
     peerDependencies:
       '@angular/common': 22.2.1
       '@angular/core': 22.2.1
-      '@sneat/api-public': 0.27.29
-      '@sneat/core': 0.27.29
+      '@sneat/api-public': 0.27.30
+      '@sneat/core': 0.27.30
       firebase: '*'
       rxjs: '>=7.8.0'
 
-  '@sneat/app-auth@0.27.29':
-    resolution: {integrity: sha512-BU8woV5wM2W9ncxbUSMUWXSXYvC4ju4h/LnIwjRMJwywvUlR+35bc4AXW013VX5Wr2JiGCXp3JHVsc1QBy0Qeg==}
+  '@sneat/app-auth@0.27.30':
+    resolution: {integrity: sha512-e4huoun3Ij+NFZqaMkg4OSwF8Efw+PtC4jRiSi0VnGaM1D/zHJDFvI4AAI89Wrn6XooWyjdG+479y30KlaCLqQ==}
     peerDependencies:
       '@angular/common': 22.2.1
       '@angular/core': 22.2.1
       '@angular/router': 22.2.1
       '@capacitor/core': '>=8.0.0 <9.0.0'
-      '@sneat/api-firebase-auth': 0.27.29
-      '@sneat/app-public': 0.27.29
-      '@sneat/auth-core': 0.27.29
-      '@sneat/core': 0.27.29
-      '@sneat/logging': 0.27.29
+      '@sneat/api-firebase-auth': 0.27.30
+      '@sneat/app-public': 0.27.30
+      '@sneat/auth-core': 0.27.30
+      '@sneat/core': 0.27.30
+      '@sneat/logging': 0.27.30
       firebase: '*'
       posthog-js: '*'
       rxjs: '>=7.8.0'
 
-  '@sneat/app-ionic@0.27.29':
-    resolution: {integrity: sha512-1xtGS+jrmYPduHiqAjQJMMecKdBm+VKIW4wB50OmkRxH5H2ieCX1CJoe3fXmIBSFaaUBxjmTdnoKR9OM3u/NJg==}
+  '@sneat/app-ionic@0.27.30':
+    resolution: {integrity: sha512-uJOQfyeJwu80olngfTzD2YDVcYywqZHUs8PVjeM/r7FAgkp++ySzkTQJxs2/bhZK3PrqlgCckl2X8HC56lbM7A==}
     peerDependencies:
       '@angular/core': 22.2.1
       '@angular/platform-browser': 22.2.1
       '@angular/router': 22.2.1
       '@ionic/angular': 9.0.6
 
-  '@sneat/app-public@0.27.29':
-    resolution: {integrity: sha512-UM0ypgOd0tt/vaHD2vMUzxYzwG2EEi8vsucq3PLlSB6JbUhdUkmz7jDVjMKIiJs02GSjhxaoVnlzRain7Y3hhA==}
+  '@sneat/app-public@0.27.30':
+    resolution: {integrity: sha512-5wUHQWpjqT5RceSgzu7i4gGopOECm1h8JdB/rB87hGyPrtJxLM0pdJD/n//SaVV3IX6HAKZQkPitiYml09iKuQ==}
     peerDependencies:
       '@angular/common': 22.2.1
       '@angular/core': 22.2.1
       '@angular/platform-browser': 22.2.1
       '@angular/router': 22.2.1
-      '@sneat/api-public': 0.27.29
-      '@sneat/core-public': 0.27.29
+      '@sneat/api-public': 0.27.30
+      '@sneat/core-public': 0.27.30
       rxjs: '>=7.8.0'
 
-  '@sneat/app@0.27.29':
-    resolution: {integrity: sha512-BfuXS0VWHTLj2diG1M54EJYOdwilNO7yfxoiRiMTtnzP4hzxplZeNBgMyHpdx9OxcRFaqQWmr8D9BqGSun6dwg==}
+  '@sneat/app@0.27.30':
+    resolution: {integrity: sha512-++CL9NJhb0Kwtgg8vISqknmX0k6YW/y7ywVP05oHJFs1qK80kziQwHwKx5Z764Y0vPbR57wT4r8qP3BPQ5PJcg==}
     peerDependencies:
       '@angular/common': 22.2.1
       '@angular/core': 22.2.1
@@ -4691,99 +4691,99 @@ packages:
       '@ionic-native/splash-screen': ^5.36.0
       '@ionic-native/status-bar': ^5.36.0
       '@ionic/angular': 9.0.6
-      '@sneat/app-auth': 0.27.29
-      '@sneat/app-ionic': 0.27.29
-      '@sneat/app-public': 0.27.29
-      '@sneat/auth-core': 0.27.29
-      '@sneat/core': 0.27.29
+      '@sneat/app-auth': 0.27.30
+      '@sneat/app-ionic': 0.27.30
+      '@sneat/app-public': 0.27.30
+      '@sneat/auth-core': 0.27.30
+      '@sneat/core': 0.27.30
       '@sneat/extension-contactus-contract': ^0.12.2
-      '@sneat/logging': 0.27.29
+      '@sneat/logging': 0.27.30
       '@sneat/random': '*'
-      '@sneat/space-services': 0.27.29
+      '@sneat/space-services': 0.27.30
       firebase: '*'
       rxjs: '>=7.8.0'
 
-  '@sneat/auth-core@0.27.29':
-    resolution: {integrity: sha512-kdwFz6N3yIpZRkCsFXF60LcV4WoiITnGiXG7zCzO9havAWqK+jbY7gI4C57G+EBmqIKf+vn6Rkv/Aj0gSM+lVg==}
+  '@sneat/auth-core@0.27.30':
+    resolution: {integrity: sha512-5wCwQMSy9/wR+71ku/P3/xA+O5dFM8vNEA/u4563bc/4yogyGbPPSjDcNXY8KhL57M4PEMSYiRqoEv8su44eEA==}
     peerDependencies:
       '@angular/common': 22.2.1
       '@angular/core': 22.2.1
       '@angular/router': 22.2.1
       '@capacitor-firebase/authentication': '>=8.0.0 <9.0.0'
       '@capacitor/core': '>=8.0.0 <9.0.0'
-      '@sneat/api': 0.27.29
-      '@sneat/auth-models': 0.27.29
-      '@sneat/core': 0.27.29
-      '@sneat/dto': 0.27.29
+      '@sneat/api': 0.27.30
+      '@sneat/auth-models': 0.27.30
+      '@sneat/core': 0.27.30
+      '@sneat/dto': 0.27.30
       '@sneat/random': '*'
       firebase: '*'
       rxjs: '>=7.8.0'
 
-  '@sneat/auth-models@0.27.29':
-    resolution: {integrity: sha512-UoBECSsk3sBWiru9COa2QyitNiPU3CYew9g4XqV6lTcDw4etajMrXCUeO/xNUuHuCpA8kQpFBvubNZKj/NaKBA==}
+  '@sneat/auth-models@0.27.30':
+    resolution: {integrity: sha512-s+lnpS/MkhInMTQGGl0+L9zc+LkggoMig5ZRzkQBGipaJ4yalbh+to/OHfcuB09DfcQCo6P9GGEevHMXYSYvEw==}
     peerDependencies:
       '@angular/common': 22.2.1
       '@angular/core': 22.2.1
       '@sneat/extension-media-contract': ^0.1.1
 
-  '@sneat/auth-ui@0.27.29':
-    resolution: {integrity: sha512-SAyvTJQ8QmKYHZ5dbbQmoJ7uKAA3vnL4X273ob/Rd9iSFKw/A2drJPgrM75kVAQTMdcIflRtRlqOqKYBGKbXWg==}
+  '@sneat/auth-ui@0.27.30':
+    resolution: {integrity: sha512-cw1T6HC1qfTl8N6WQexwScp/lVxTZIx7pg3ftTMu8OZlm3K/fHsEWWBFv/G0OcUP48rC4fEY78QxDgy85MQlkw==}
     peerDependencies:
       '@angular/common': 22.2.1
       '@angular/core': 22.2.1
       '@angular/forms': 22.2.1
       '@angular/router': 22.2.1
       '@ionic/angular': 9.0.6
-      '@sneat/api': 0.27.29
-      '@sneat/auth-core': 0.27.29
-      '@sneat/auth-models': 0.27.29
-      '@sneat/core': 0.27.29
+      '@sneat/api': 0.27.30
+      '@sneat/auth-core': 0.27.30
+      '@sneat/auth-models': 0.27.30
+      '@sneat/core': 0.27.30
       '@sneat/random': '*'
-      '@sneat/space-services': 0.27.29
+      '@sneat/space-services': 0.27.30
       firebase: '*'
 
-  '@sneat/components@0.27.29':
-    resolution: {integrity: sha512-FUR60N0mm4QxYMihRjrbZErP9FL3WTAEAGZDems3R103C1gub2B0vyYY9YWxJlD1UwjTn27PBDw7uH6pqmDr4Q==}
+  '@sneat/components@0.27.30':
+    resolution: {integrity: sha512-u5U41sRLH/vwNIM/AWyGA0yGL1bEzH9aoXgrX0iGrLgrNyX7FwNXwV+1WB4kGGfIsUkI0PFc5M5yP2ktUo18KA==}
     peerDependencies:
       '@angular/common': 22.2.1
       '@angular/core': 22.2.1
       '@ionic/angular': 9.0.6
-      '@sneat/core-public': 0.27.29
+      '@sneat/core-public': 0.27.30
 
-  '@sneat/core-public@0.27.29':
-    resolution: {integrity: sha512-ZjoKxslO0sA66fF04ueb/ROEwAKUVaxhs799TPpHUei0zb9Mey5rluUgwXXr52BJOI0Tg7ZBGePO9tvIZacpCw==}
+  '@sneat/core-public@0.27.30':
+    resolution: {integrity: sha512-DRPFHQWi76lGHXuR7+j1KpIOUuLKM8C2e7s14B7Gx72oR9NKPljux+DeQHqzFysKdVWF6R9/1GUXtV/xhQ40gw==}
     peerDependencies:
       '@angular/core': 22.2.1
 
-  '@sneat/core@0.27.29':
-    resolution: {integrity: sha512-3MQcZW2SpkcVDe272gCuONsUaOvkeXxHzeD2MS0CcyLaVcKUJeKB9eBuZTh/xaeAMUKA4NgGoj2mcAJpEV4RCQ==}
+  '@sneat/core@0.27.30':
+    resolution: {integrity: sha512-KDeLsyvxpUdDsCykkGnecTov7EtLc1c0q69E8HZdGmfQxcbGGv/DYEyJ98AnUNqVjvoh2mxxKzZWKj9TN2jbvA==}
     peerDependencies:
       '@angular/animations': 22.2.1
       '@angular/common': 22.2.1
       '@angular/core': 22.2.1
       '@angular/router': 22.2.1
       '@ionic/angular': 9.0.6
-      '@sneat/core-public': 0.27.29
+      '@sneat/core-public': 0.27.30
       firebase: '*'
       rxjs: '>=7.8.0'
     peerDependenciesMeta:
       firebase:
         optional: true
 
-  '@sneat/data@0.27.29':
-    resolution: {integrity: sha512-tDOe2xv3Au1+1bFGzqHrhaTXYaV/yh7/fAKaaOeFdf6njolVvZf7GHar+XAzeaOWqQQYG5C8Hpux16aYGb2huA==}
+  '@sneat/data@0.27.30':
+    resolution: {integrity: sha512-4ZYwHQJffWuMLtpfhH3CkDotuysutpoGHWkRqh0G7M9kgf5uLejTpGQoZ1f09pXwPYImVErvfAxlG6WRkBh8sg==}
     peerDependencies:
       '@angular/common': 22.2.1
       '@angular/core': 22.2.1
 
-  '@sneat/datagrid@0.27.29':
-    resolution: {integrity: sha512-vysXycYzg+BNpq9CYxnfO8MaNzxJEXDQQ+OlxKALbD0JkctJYILSRAhfP7kUg10In3NdVv6oVAJU1AxV0xGJHw==}
+  '@sneat/datagrid@0.27.30':
+    resolution: {integrity: sha512-8DnJnlhEopaUSwQihiqvmWpoXRUFSmoJIfC+TFObuyDPQIUj2WY9fcKgOKkgw+/M/PAV5JsCUhgUhEccQhxv8w==}
     peerDependencies:
       '@angular/common': 22.2.1
       '@angular/core': 22.2.1
 
-  '@sneat/dto@0.27.29':
-    resolution: {integrity: sha512-l3N5rsw8vDZtvHGg4jkqwCORJPpEiZ3DprJ5G40Y6muYYgahPJ3FkKNwYFbtkmPhcb1NfgRA0e6uIKdIIVh3Mw==}
+  '@sneat/dto@0.27.30':
+    resolution: {integrity: sha512-ja4myDkrUQueQuP/xvrXwu3JSd1bLanALGvF00esLctHO5EvFH99X3aZlyxM+FF1UVNi4dkK1t0uiBkhejdheg==}
     peerDependencies:
       '@angular/common': 22.2.1
       '@angular/core': 22.2.1
@@ -4799,10 +4799,10 @@ packages:
     resolution: {integrity: sha512-FfcyY5NPz3KpwPgZOV2TB8jM0NtLHyrE6LDP+CMllL9hN+1LCxWosE1og67vmNpCGcJURoy2n+tmHc813uf7Ew==}
     peerDependencies:
       '@angular/core': 22.2.1
-      '@sneat/core': 0.27.29
-      '@sneat/dto': 0.27.29
+      '@sneat/core': 0.27.30
+      '@sneat/dto': 0.27.30
       '@sneat/extension-media-contract': workspace:^
-      '@sneat/space-models': 0.27.29
+      '@sneat/space-models': 0.27.30
       rxjs: ^7.0.0
 
   '@sneat/extension-calendarius-contract@0.27.8':
@@ -4816,11 +4816,11 @@ packages:
     resolution: {integrity: sha512-U9YAgcoJIIMmRAhUhzh8vk2tJGGViJQHYmTsF0ncH2wd7+3afbHAYrzMXWL6jP4tpq0+WCni3rTT5OpCTi5Jzg==}
     peerDependencies:
       '@angular/core': 22.2.1
-      '@sneat/auth-models': 0.27.29
-      '@sneat/core': 0.27.29
-      '@sneat/dto': 0.27.29
+      '@sneat/auth-models': 0.27.30
+      '@sneat/core': 0.27.30
+      '@sneat/dto': 0.27.30
       '@sneat/extension-media-contract': workspace:^
-      '@sneat/space-models': 0.27.29
+      '@sneat/space-models': 0.27.30
       rxjs: ^7.0.0
 
   '@sneat/extension-contactus-ui@0.14.20':
@@ -4832,23 +4832,23 @@ packages:
       '@angular/forms': 22.2.1
       '@angular/router': 22.2.1
       '@ionic/angular': 9.0.6
-      '@sneat/api': 0.27.29
-      '@sneat/app': 0.27.29
-      '@sneat/auth-core': 0.27.29
-      '@sneat/auth-models': 0.27.29
-      '@sneat/auth-ui': 0.27.29
-      '@sneat/components': 0.27.29
-      '@sneat/core': 0.27.29
-      '@sneat/dto': 0.27.29
+      '@sneat/api': 0.27.30
+      '@sneat/app': 0.27.30
+      '@sneat/auth-core': 0.27.30
+      '@sneat/auth-models': 0.27.30
+      '@sneat/auth-ui': 0.27.30
+      '@sneat/components': 0.27.30
+      '@sneat/core': 0.27.30
+      '@sneat/dto': 0.27.30
       '@sneat/extension-assetus-contract': ^0.2.2
       '@sneat/extension-calendarius-contract': 0.27.8
       '@sneat/extension-contactus-contract': ^0.12.2
       '@sneat/extension-media-contract': ^0.1.1
       '@sneat/media': ^0.27.19
-      '@sneat/space-components': 0.27.29
-      '@sneat/space-models': 0.27.29
-      '@sneat/space-services': 0.27.29
-      '@sneat/ui': 0.27.29
+      '@sneat/space-components': 0.27.30
+      '@sneat/space-models': 0.27.30
+      '@sneat/space-services': 0.27.30
+      '@sneat/ui': 0.27.30
       rxjs: ^7.0.0
 
   '@sneat/extension-contactus@0.14.20':
@@ -4859,21 +4859,21 @@ packages:
       '@angular/forms': 22.2.1
       '@angular/router': 22.2.1
       '@ionic/angular': 9.0.6
-      '@sneat/api': 0.27.29
-      '@sneat/auth-core': 0.27.29
-      '@sneat/auth-models': 0.27.29
-      '@sneat/auth-ui': 0.27.29
-      '@sneat/components': 0.27.29
-      '@sneat/core': 0.27.29
-      '@sneat/dto': 0.27.29
+      '@sneat/api': 0.27.30
+      '@sneat/auth-core': 0.27.30
+      '@sneat/auth-models': 0.27.30
+      '@sneat/auth-ui': 0.27.30
+      '@sneat/components': 0.27.30
+      '@sneat/core': 0.27.30
+      '@sneat/dto': 0.27.30
       '@sneat/extension-assetus-contract': ^0.2.2
       '@sneat/extension-contactus-contract': ^0.12.2
       '@sneat/extension-contactus-ui': ^0.14.0
       '@sneat/random': '>=0.0.4 <0.1.0'
-      '@sneat/space-components': 0.27.29
-      '@sneat/space-models': 0.27.29
-      '@sneat/space-services': 0.27.29
-      '@sneat/ui': 0.27.29
+      '@sneat/space-components': 0.27.30
+      '@sneat/space-models': 0.27.30
+      '@sneat/space-services': 0.27.30
+      '@sneat/ui': 0.27.30
       better-qr: ^0.1.2
       rxjs: ^7.0.0
 
@@ -4884,28 +4884,28 @@ packages:
     resolution: {integrity: sha512-rp+gMX9Dd3rUwlIFiWkLTH3ZE+1hZtcDaap3axHZ6onLKsqvEw1Vkx+ocAiCkFcnT//TqWKSm/KkAucZw1hJ7g==}
     peerDependencies:
       '@angular/core': 22.2.1
-      '@sneat/core': 0.27.29
-      '@sneat/data': 0.27.29
-      '@sneat/dto': 0.27.29
-      '@sneat/space-models': 0.27.29
+      '@sneat/core': 0.27.30
+      '@sneat/data': 0.27.30
+      '@sneat/dto': 0.27.30
+      '@sneat/space-models': 0.27.30
       rxjs: ^7.0.0
       vitest: ^4.0.9
 
-  '@sneat/grid@0.27.29':
-    resolution: {integrity: sha512-O8XBPqRbHTQ4Xaz3povneiubQdWd6e1G4wCmzGl8hEJkr873E1aq04Ve51N5ktS+Ja8+ksCWdV612wNp58hELg==}
+  '@sneat/grid@0.27.30':
+    resolution: {integrity: sha512-JDwuQAw5pg9rDemTWiIKWDLuC9YcqXhKcirFiS7exMIb1qlsFpisZALSrmXqOOt5wmya+d4bNcC5Fucvo/n6vQ==}
     peerDependencies:
       '@angular/common': 22.2.1
       '@angular/core': 22.2.1
 
-  '@sneat/logging@0.27.29':
-    resolution: {integrity: sha512-P9tUaYLcEL5gxiT9qEfpxJhvibS0EEBT0BgPrGK9cb+L7oyJAOR7ZF9os7YevqUimOMmTRsQZxiUZMuRQBpCRA==}
+  '@sneat/logging@0.27.30':
+    resolution: {integrity: sha512-1Fktl7Cz27OEQkmgtffz6+ETSjtPbs8iib0sYTYZdSrAFI3dOOQNO47NPhDEV2qHRCVeVX8I3bgmkOSe7M3CbQ==}
     peerDependencies:
       '@angular/common': 22.2.1
       '@angular/core': 22.2.1
       '@angular/router': 22.2.1
       '@ionic/angular': 9.0.6
       '@sentry/angular': '*'
-      '@sneat/core': 0.27.29
+      '@sneat/core': 0.27.30
       firebase: '*'
       posthog-js: '*'
       rxjs: '>=7.8.0'
@@ -4916,7 +4916,7 @@ packages:
       '@angular/common': 22.2.1
       '@angular/core': 22.2.1
       '@ionic/angular': 9.0.6
-      '@sneat/api-public': 0.27.29
+      '@sneat/api-public': 0.27.30
       '@sneat/extension-media-contract': ^0.1.1
       rxjs: '>=7.8.0'
 
@@ -4932,42 +4932,42 @@ packages:
       '@angular/common': 22.2.1
       '@angular/core': 22.2.1
 
-  '@sneat/space-components@0.27.29':
-    resolution: {integrity: sha512-V6efmm2PVWM0VymontPJJPMv39DJ6qJhaxlG4BBosFxG4DHZWEEVRjLCDFEkJhFCY3YdvEfffsNuMtI/xzIh2g==}
+  '@sneat/space-components@0.27.30':
+    resolution: {integrity: sha512-UkFHj5xjosT6eaIe62uYcnM219xywYyCeZdTvQLibl7JtTeTAmrqbJFfrjzTnPanuwKkUr+ywqYlHWBod8Ie1g==}
     peerDependencies:
       '@angular/common': 22.2.1
       '@angular/core': 22.2.1
       '@ionic/angular': 9.0.6
 
-  '@sneat/space-models@0.27.29':
-    resolution: {integrity: sha512-6zZU+JZgQiwlnEvVhvCVICBH6UcvApZ+nnZUAPlrBH896eeBko64xijBEBkX9Ju9wRbLGgO+Kq6tBPfdBK4Cnw==}
+  '@sneat/space-models@0.27.30':
+    resolution: {integrity: sha512-1OjBInAmRaInPJPhaE3rSsjTIM/0XocDHN5bXN64pCbAPrMMkiOJ13zKfPA06M7RM0ZkTSOxeeRJ/hTB1Yxuwg==}
     peerDependencies:
       '@angular/common': 22.2.1
       '@angular/core': 22.2.1
 
-  '@sneat/space-services@0.27.29':
-    resolution: {integrity: sha512-bAsTbhe9x/+ABaPTtrOKUSxIDWENfLMLLX2cTY2tCiQEmt8kIfOBX9ISKlPPDpY92nm/AUWcowcZYXecWWOCTQ==}
+  '@sneat/space-services@0.27.30':
+    resolution: {integrity: sha512-SRSKNrBwkMgnaiiWqPcK4NnWaGOStxEGBhGm1lA9tOTzPzagU7Z7AI87FxvKdFo5IEputd48TspiF2oDbH/zVQ==}
     peerDependencies:
       '@angular/common': 22.2.1
       '@angular/core': 22.2.1
       '@ionic/angular': 9.0.6
-      '@sneat/core': 0.27.29
+      '@sneat/core': 0.27.30
       '@sneat/extension-contactus-contract': ^0.12.2
       firebase: '*'
     peerDependenciesMeta:
       '@ionic/angular':
         optional: true
 
-  '@sneat/ui@0.27.29':
-    resolution: {integrity: sha512-3HKRxg42602BovKqtFo0sYAn9vPkXO5BSntzu3BklcEMC2s1o1/PUimERNLpwwrLj3m8iQ/MZwqoSEXMQ81wQA==}
+  '@sneat/ui@0.27.30':
+    resolution: {integrity: sha512-z66Udg+4unF/yFnTJItNfyR4h7bJgYFn5sHTg1cySbjrWaHtRSbXC07qEB1sxDSKmzDwV1KtHjCHh/TmdFZmEA==}
     peerDependencies:
       '@angular/common': 22.2.1
       '@angular/core': 22.2.1
       '@ionic/angular': 9.0.6
-      '@sneat/logging': 0.27.29
+      '@sneat/logging': 0.27.30
 
-  '@sneat/wizard@0.27.29':
-    resolution: {integrity: sha512-5dC0ODgD0XEJHjMUUFQZ5NTGiID225CLM1j4P9OKOR/St9ELWmTh94vDj9aulMdENpbBx2LBqOQ9GEw0FOt/Pg==}
+  '@sneat/wizard@0.27.30':
+    resolution: {integrity: sha512-K1Li5C3vpji/pgHM7ArGLFXnKOmzkOCtJ8pF32FxyKm6nVHC62U841FJArE6QY09SjL+iflp6bVYU9LB7fyxPg==}
     peerDependencies:
       '@angular/common': 22.2.1
       '@angular/core': 22.2.1
@@ -14981,50 +14981,50 @@ snapshots:
     dependencies:
       '@sinonjs/commons': 3.0.1
 
-  '@sneat/api-firebase-auth@0.27.29(7479d083c2291c4bb8112f9496f4a27f)':
+  '@sneat/api-firebase-auth@0.27.30(da515b6556b5c1adfd66e65a1a0d2fd6)':
     dependencies:
       '@angular/common': 22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
-      '@sneat/api-public': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2)
-      '@sneat/core': 0.27.29(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
+      '@sneat/api-public': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2)
+      '@sneat/core': 0.27.30(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
       firebase: 12.19.0
       tslib: 2.8.1
 
-  '@sneat/api-public@0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2)':
+  '@sneat/api-public@0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2)':
     dependencies:
       '@angular/common': 22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
-      '@sneat/core-public': 0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
+      '@sneat/core-public': 0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
       rxjs: 7.8.2
       tslib: 2.8.1
 
-  '@sneat/api@0.27.29(6a23581084c476b32a9860ec484ec450)':
+  '@sneat/api@0.27.30(73c8940ac2e5a4af941a8035c0e1ddfa)':
     dependencies:
       '@angular/common': 22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
-      '@sneat/api-public': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2)
-      '@sneat/core': 0.27.29(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
+      '@sneat/api-public': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2)
+      '@sneat/core': 0.27.30(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
       firebase: 12.19.0
       rxjs: 7.8.2
       tslib: 2.8.1
 
-  '@sneat/app-auth@0.27.29(d4b26f5a34d2577ac5c7c690d7d0973b)':
+  '@sneat/app-auth@0.27.30(a26cace170776019477653ca29e06625)':
     dependencies:
       '@angular/common': 22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
       '@angular/router': 22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2)
       '@capacitor/core': 8.5.2
-      '@sneat/api-firebase-auth': 0.27.29(7479d083c2291c4bb8112f9496f4a27f)
-      '@sneat/app-public': 0.27.29(463001afaf337e7e2a6303b64773cf16)
-      '@sneat/auth-core': 0.27.29(8c1cf709db130ff6f85c4acd27cc92df)
-      '@sneat/core': 0.27.29(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
-      '@sneat/logging': 0.27.29(5dbb86da5d0b34bdcf58afe98723fbbc)
+      '@sneat/api-firebase-auth': 0.27.30(da515b6556b5c1adfd66e65a1a0d2fd6)
+      '@sneat/app-public': 0.27.30(67e8087e31258ed35a60a67db539f748)
+      '@sneat/auth-core': 0.27.30(818192667d7759fc4e7b256d3e775a4b)
+      '@sneat/core': 0.27.30(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
+      '@sneat/logging': 0.27.30(3497db9a14d5a88070bc41ad0ff46cf5)
       firebase: 12.19.0
       posthog-js: 1.419.3
       rxjs: 7.8.2
       tslib: 2.8.1
 
-  '@sneat/app-ionic@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))':
+  '@sneat/app-ionic@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))':
     dependencies:
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
       '@angular/platform-browser': 22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
@@ -15032,18 +15032,18 @@ snapshots:
       '@ionic/angular': 9.0.6(69f74dfb54be11360191aaebe86659e4)
       tslib: 2.8.1
 
-  '@sneat/app-public@0.27.29(463001afaf337e7e2a6303b64773cf16)':
+  '@sneat/app-public@0.27.30(67e8087e31258ed35a60a67db539f748)':
     dependencies:
       '@angular/common': 22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
       '@angular/platform-browser': 22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
       '@angular/router': 22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2)
-      '@sneat/api-public': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2)
-      '@sneat/core-public': 0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
+      '@sneat/api-public': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2)
+      '@sneat/core-public': 0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
       rxjs: 7.8.2
       tslib: 2.8.1
 
-  '@sneat/app@0.27.29(5c1f3c8d9175f8a63d73767b16a8ca81)':
+  '@sneat/app@0.27.30(28b3daac230cf5d843d6a1ba1772fd45)':
     dependencies:
       '@angular/common': 22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
@@ -15053,98 +15053,98 @@ snapshots:
       '@ionic-native/splash-screen': 5.36.0(@ionic-native/core@5.36.0(rxjs@7.8.2))(rxjs@7.8.2)
       '@ionic-native/status-bar': 5.36.0(@ionic-native/core@5.36.0(rxjs@7.8.2))(rxjs@7.8.2)
       '@ionic/angular': 9.0.6(69f74dfb54be11360191aaebe86659e4)
-      '@sneat/app-auth': 0.27.29(d4b26f5a34d2577ac5c7c690d7d0973b)
-      '@sneat/app-ionic': 0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))
-      '@sneat/app-public': 0.27.29(463001afaf337e7e2a6303b64773cf16)
-      '@sneat/auth-core': 0.27.29(8c1cf709db130ff6f85c4acd27cc92df)
-      '@sneat/core': 0.27.29(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
-      '@sneat/extension-contactus-contract': 0.12.11(91a4895e0421369ca3fbbe77838f0d84)
-      '@sneat/logging': 0.27.29(5dbb86da5d0b34bdcf58afe98723fbbc)
+      '@sneat/app-auth': 0.27.30(a26cace170776019477653ca29e06625)
+      '@sneat/app-ionic': 0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))
+      '@sneat/app-public': 0.27.30(67e8087e31258ed35a60a67db539f748)
+      '@sneat/auth-core': 0.27.30(818192667d7759fc4e7b256d3e775a4b)
+      '@sneat/core': 0.27.30(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
+      '@sneat/extension-contactus-contract': 0.12.11(c53e07ae11aa2a1bbbb1e6e371bb25dd)
+      '@sneat/logging': 0.27.30(3497db9a14d5a88070bc41ad0ff46cf5)
       '@sneat/random': 0.0.4(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
-      '@sneat/space-services': 0.27.29(8b5e2cf2255065d9361e98dad508df84)
+      '@sneat/space-services': 0.27.30(5a962aabf496710a6546c58cf63d9789)
       firebase: 12.19.0
       rxjs: 7.8.2
       tslib: 2.8.1
 
-  '@sneat/auth-core@0.27.29(8c1cf709db130ff6f85c4acd27cc92df)':
+  '@sneat/auth-core@0.27.30(818192667d7759fc4e7b256d3e775a4b)':
     dependencies:
       '@angular/common': 22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
       '@angular/router': 22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2)
       '@capacitor-firebase/authentication': 8.5.2(@capacitor/core@8.5.2)(firebase@12.19.0)
       '@capacitor/core': 8.5.2
-      '@sneat/api': 0.27.29(6a23581084c476b32a9860ec484ec450)
-      '@sneat/auth-models': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/extension-media-contract@0.1.1)
-      '@sneat/core': 0.27.29(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
-      '@sneat/dto': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
+      '@sneat/api': 0.27.30(73c8940ac2e5a4af941a8035c0e1ddfa)
+      '@sneat/auth-models': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/extension-media-contract@0.1.1)
+      '@sneat/core': 0.27.30(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
+      '@sneat/dto': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
       '@sneat/random': 0.0.4(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
       firebase: 12.19.0
       rxjs: 7.8.2
       tslib: 2.8.1
 
-  '@sneat/auth-models@0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/extension-media-contract@0.1.1)':
+  '@sneat/auth-models@0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/extension-media-contract@0.1.1)':
     dependencies:
       '@angular/common': 22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
       '@sneat/extension-media-contract': 0.1.1
       tslib: 2.8.1
 
-  '@sneat/auth-ui@0.27.29(4e14e78714f727576f916babb5f6ac90)':
+  '@sneat/auth-ui@0.27.30(63c2162294130ce01e0315b718bc76f9)':
     dependencies:
       '@angular/common': 22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
       '@angular/forms': 22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2)
       '@angular/router': 22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2)
       '@ionic/angular': 9.0.6(69f74dfb54be11360191aaebe86659e4)
-      '@sneat/api': 0.27.29(6a23581084c476b32a9860ec484ec450)
-      '@sneat/auth-core': 0.27.29(8c1cf709db130ff6f85c4acd27cc92df)
-      '@sneat/auth-models': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/extension-media-contract@0.1.1)
-      '@sneat/core': 0.27.29(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
+      '@sneat/api': 0.27.30(73c8940ac2e5a4af941a8035c0e1ddfa)
+      '@sneat/auth-core': 0.27.30(818192667d7759fc4e7b256d3e775a4b)
+      '@sneat/auth-models': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/extension-media-contract@0.1.1)
+      '@sneat/core': 0.27.30(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
       '@sneat/random': 0.0.4(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
-      '@sneat/space-services': 0.27.29(8b5e2cf2255065d9361e98dad508df84)
+      '@sneat/space-services': 0.27.30(5a962aabf496710a6546c58cf63d9789)
       firebase: 12.19.0
       tslib: 2.8.1
 
-  '@sneat/components@0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))':
+  '@sneat/components@0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))':
     dependencies:
       '@angular/common': 22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
       '@ionic/angular': 9.0.6(69f74dfb54be11360191aaebe86659e4)
-      '@sneat/core-public': 0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
+      '@sneat/core-public': 0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
       ionicons: 8.1.0
       tslib: 2.8.1
 
-  '@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))':
+  '@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))':
     dependencies:
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
       tslib: 2.8.1
 
-  '@sneat/core@0.27.29(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)':
+  '@sneat/core@0.27.30(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)':
     dependencies:
       '@angular/animations': 22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
       '@angular/common': 22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
       '@angular/router': 22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2)
       '@ionic/angular': 9.0.6(69f74dfb54be11360191aaebe86659e4)
-      '@sneat/core-public': 0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
+      '@sneat/core-public': 0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
       rxjs: 7.8.2
       tslib: 2.8.1
     optionalDependencies:
       firebase: 12.19.0
 
-  '@sneat/data@0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))':
+  '@sneat/data@0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))':
     dependencies:
       '@angular/common': 22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
       tslib: 2.8.1
 
-  '@sneat/datagrid@0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))':
+  '@sneat/datagrid@0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))':
     dependencies:
       '@angular/common': 22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
       tslib: 2.8.1
 
-  '@sneat/dto@0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))':
+  '@sneat/dto@0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))':
     dependencies:
       '@angular/common': 22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
@@ -15157,13 +15157,13 @@ snapshots:
       '@ionic/angular': 9.0.6(69f74dfb54be11360191aaebe86659e4)
       tslib: 2.8.1
 
-  '@sneat/extension-assetus-contract@0.2.4(ec67f48360bb78d7ee355046d23a24fe)':
+  '@sneat/extension-assetus-contract@0.2.4(17785cc4c777f6d263b83544ade3a21e)':
     dependencies:
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
-      '@sneat/core': 0.27.29(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
-      '@sneat/dto': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
+      '@sneat/core': 0.27.30(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
+      '@sneat/dto': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
       '@sneat/extension-media-contract': 0.1.1
-      '@sneat/space-models': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
+      '@sneat/space-models': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
       rxjs: 7.8.2
       tslib: 2.8.1
 
@@ -15174,18 +15174,18 @@ snapshots:
       rxjs: 7.8.2
       tslib: 2.8.1
 
-  '@sneat/extension-contactus-contract@0.12.11(91a4895e0421369ca3fbbe77838f0d84)':
+  '@sneat/extension-contactus-contract@0.12.11(c53e07ae11aa2a1bbbb1e6e371bb25dd)':
     dependencies:
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
-      '@sneat/auth-models': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/extension-media-contract@0.1.1)
-      '@sneat/core': 0.27.29(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
-      '@sneat/dto': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
+      '@sneat/auth-models': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/extension-media-contract@0.1.1)
+      '@sneat/core': 0.27.30(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
+      '@sneat/dto': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
       '@sneat/extension-media-contract': 0.1.1
-      '@sneat/space-models': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
+      '@sneat/space-models': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
       rxjs: 7.8.2
       tslib: 2.8.1
 
-  '@sneat/extension-contactus-ui@0.14.20(a9de07e15f0d721d2e2bea7066ca94f9)':
+  '@sneat/extension-contactus-ui@0.14.20(d98b44cde252ff428124e97757c386b3)':
     dependencies:
       '@angular/animations': 22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
       '@angular/common': 22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
@@ -15193,48 +15193,48 @@ snapshots:
       '@angular/forms': 22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2)
       '@angular/router': 22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2)
       '@ionic/angular': 9.0.6(69f74dfb54be11360191aaebe86659e4)
-      '@sneat/api': 0.27.29(6a23581084c476b32a9860ec484ec450)
-      '@sneat/app': 0.27.29(5c1f3c8d9175f8a63d73767b16a8ca81)
-      '@sneat/auth-core': 0.27.29(8c1cf709db130ff6f85c4acd27cc92df)
-      '@sneat/auth-models': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/extension-media-contract@0.1.1)
-      '@sneat/auth-ui': 0.27.29(4e14e78714f727576f916babb5f6ac90)
-      '@sneat/components': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))
-      '@sneat/core': 0.27.29(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
-      '@sneat/dto': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
-      '@sneat/extension-assetus-contract': 0.2.4(ec67f48360bb78d7ee355046d23a24fe)
+      '@sneat/api': 0.27.30(73c8940ac2e5a4af941a8035c0e1ddfa)
+      '@sneat/app': 0.27.30(28b3daac230cf5d843d6a1ba1772fd45)
+      '@sneat/auth-core': 0.27.30(818192667d7759fc4e7b256d3e775a4b)
+      '@sneat/auth-models': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/extension-media-contract@0.1.1)
+      '@sneat/auth-ui': 0.27.30(63c2162294130ce01e0315b718bc76f9)
+      '@sneat/components': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))
+      '@sneat/core': 0.27.30(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
+      '@sneat/dto': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
+      '@sneat/extension-assetus-contract': 0.2.4(17785cc4c777f6d263b83544ade3a21e)
       '@sneat/extension-calendarius-contract': 0.27.8(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
-      '@sneat/extension-contactus-contract': 0.12.11(91a4895e0421369ca3fbbe77838f0d84)
+      '@sneat/extension-contactus-contract': 0.12.11(c53e07ae11aa2a1bbbb1e6e371bb25dd)
       '@sneat/extension-media-contract': 0.1.1
-      '@sneat/media': 0.27.27(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/api-public@0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@sneat/extension-media-contract@0.1.1)(rxjs@7.8.2)
-      '@sneat/space-components': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))
-      '@sneat/space-models': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
-      '@sneat/space-services': 0.27.29(8b5e2cf2255065d9361e98dad508df84)
-      '@sneat/ui': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/logging@0.27.29(5dbb86da5d0b34bdcf58afe98723fbbc))
+      '@sneat/media': 0.27.27(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/api-public@0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@sneat/extension-media-contract@0.1.1)(rxjs@7.8.2)
+      '@sneat/space-components': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))
+      '@sneat/space-models': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
+      '@sneat/space-services': 0.27.30(5a962aabf496710a6546c58cf63d9789)
+      '@sneat/ui': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/logging@0.27.30(3497db9a14d5a88070bc41ad0ff46cf5))
       rxjs: 7.8.2
       tslib: 2.8.1
 
-  '@sneat/extension-contactus@0.14.20(d9a6ffee99753249aaf957c79b3418fd)':
+  '@sneat/extension-contactus@0.14.20(b969c420f11614bd9083233096a03126)':
     dependencies:
       '@angular/common': 22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
       '@angular/forms': 22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2)
       '@angular/router': 22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2)
       '@ionic/angular': 9.0.6(69f74dfb54be11360191aaebe86659e4)
-      '@sneat/api': 0.27.29(6a23581084c476b32a9860ec484ec450)
-      '@sneat/auth-core': 0.27.29(8c1cf709db130ff6f85c4acd27cc92df)
-      '@sneat/auth-models': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/extension-media-contract@0.1.1)
-      '@sneat/auth-ui': 0.27.29(4e14e78714f727576f916babb5f6ac90)
-      '@sneat/components': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))
-      '@sneat/core': 0.27.29(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
-      '@sneat/dto': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
-      '@sneat/extension-assetus-contract': 0.2.4(ec67f48360bb78d7ee355046d23a24fe)
-      '@sneat/extension-contactus-contract': 0.12.11(91a4895e0421369ca3fbbe77838f0d84)
-      '@sneat/extension-contactus-ui': 0.14.20(a9de07e15f0d721d2e2bea7066ca94f9)
+      '@sneat/api': 0.27.30(73c8940ac2e5a4af941a8035c0e1ddfa)
+      '@sneat/auth-core': 0.27.30(818192667d7759fc4e7b256d3e775a4b)
+      '@sneat/auth-models': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/extension-media-contract@0.1.1)
+      '@sneat/auth-ui': 0.27.30(63c2162294130ce01e0315b718bc76f9)
+      '@sneat/components': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))
+      '@sneat/core': 0.27.30(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
+      '@sneat/dto': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
+      '@sneat/extension-assetus-contract': 0.2.4(17785cc4c777f6d263b83544ade3a21e)
+      '@sneat/extension-contactus-contract': 0.12.11(c53e07ae11aa2a1bbbb1e6e371bb25dd)
+      '@sneat/extension-contactus-ui': 0.14.20(d98b44cde252ff428124e97757c386b3)
       '@sneat/random': 0.0.4(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
-      '@sneat/space-components': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))
-      '@sneat/space-models': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
-      '@sneat/space-services': 0.27.29(8b5e2cf2255065d9361e98dad508df84)
-      '@sneat/ui': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/logging@0.27.29(5dbb86da5d0b34bdcf58afe98723fbbc))
+      '@sneat/space-components': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))
+      '@sneat/space-models': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
+      '@sneat/space-services': 0.27.30(5a962aabf496710a6546c58cf63d9789)
+      '@sneat/ui': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/logging@0.27.30(3497db9a14d5a88070bc41ad0ff46cf5))
       better-qr: 0.1.2
       rxjs: 7.8.2
       tslib: 2.8.1
@@ -15243,42 +15243,42 @@ snapshots:
     dependencies:
       tslib: 2.8.1
 
-  '@sneat/extension-remindius-contract@0.2.3(137cd6facdcf9017e2c1ea844560473a)':
+  '@sneat/extension-remindius-contract@0.2.3(c7cc7c160145d01c42ab2b1c8b281262)':
     dependencies:
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
-      '@sneat/core': 0.27.29(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
-      '@sneat/data': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
-      '@sneat/dto': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
-      '@sneat/space-models': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
+      '@sneat/core': 0.27.30(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
+      '@sneat/data': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
+      '@sneat/dto': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
+      '@sneat/space-models': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))
       rxjs: 7.8.2
       tslib: 2.8.1
       vitest: 4.1.11(@types/node@24.19.1)(@vitest/coverage-v8@4.1.11)(@vitest/ui@4.1.11)(jsdom@29.1.1(@noble/hashes@1.8.0))(vite@7.3.6(@types/node@24.19.1)(jiti@2.7.0)(less@4.9.1(supports-color@7.2.0))(lightningcss@1.33.0)(sass-embedded@1.104.1)(sass@1.104.1)(terser@5.51.2)(yaml@2.9.0))
 
-  '@sneat/grid@0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))':
+  '@sneat/grid@0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))':
     dependencies:
       '@angular/common': 22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
       tslib: 2.8.1
 
-  '@sneat/logging@0.27.29(5dbb86da5d0b34bdcf58afe98723fbbc)':
+  '@sneat/logging@0.27.30(3497db9a14d5a88070bc41ad0ff46cf5)':
     dependencies:
       '@angular/common': 22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
       '@angular/router': 22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2)
       '@ionic/angular': 9.0.6(69f74dfb54be11360191aaebe86659e4)
       '@sentry/angular': 10.71.0(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(rxjs@7.8.2)
-      '@sneat/core': 0.27.29(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
+      '@sneat/core': 0.27.30(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
       firebase: 12.19.0
       posthog-js: 1.419.3
       rxjs: 7.8.2
       tslib: 2.8.1
 
-  '@sneat/media@0.27.27(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/api-public@0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@sneat/extension-media-contract@0.1.1)(rxjs@7.8.2)':
+  '@sneat/media@0.27.27(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/api-public@0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@sneat/extension-media-contract@0.1.1)(rxjs@7.8.2)':
     dependencies:
       '@angular/common': 22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
       '@ionic/angular': 9.0.6(69f74dfb54be11360191aaebe86659e4)
-      '@sneat/api-public': 0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2)
+      '@sneat/api-public': 0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2)
       '@sneat/extension-media-contract': 0.1.1
       rxjs: 7.8.2
       tslib: 2.8.1
@@ -15295,39 +15295,39 @@ snapshots:
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
       tslib: 2.3.1
 
-  '@sneat/space-components@0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))':
+  '@sneat/space-components@0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))':
     dependencies:
       '@angular/common': 22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
       '@ionic/angular': 9.0.6(69f74dfb54be11360191aaebe86659e4)
       tslib: 2.8.1
 
-  '@sneat/space-models@0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))':
+  '@sneat/space-models@0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))':
     dependencies:
       '@angular/common': 22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
       tslib: 2.8.1
 
-  '@sneat/space-services@0.27.29(8b5e2cf2255065d9361e98dad508df84)':
+  '@sneat/space-services@0.27.30(5a962aabf496710a6546c58cf63d9789)':
     dependencies:
       '@angular/common': 22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
-      '@sneat/core': 0.27.29(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.29(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
-      '@sneat/extension-contactus-contract': 0.12.11(91a4895e0421369ca3fbbe77838f0d84)
+      '@sneat/core': 0.27.30(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/router@22.2.1(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@angular/platform-browser@22.2.1(@angular/animations@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/core-public@0.27.30(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)))(firebase@12.19.0)(rxjs@7.8.2)
+      '@sneat/extension-contactus-contract': 0.12.11(c53e07ae11aa2a1bbbb1e6e371bb25dd)
       firebase: 12.19.0
       tslib: 2.8.1
     optionalDependencies:
       '@ionic/angular': 9.0.6(69f74dfb54be11360191aaebe86659e4)
 
-  '@sneat/ui@0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/logging@0.27.29(5dbb86da5d0b34bdcf58afe98723fbbc))':
+  '@sneat/ui@0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(@ionic/angular@9.0.6(69f74dfb54be11360191aaebe86659e4))(@sneat/logging@0.27.30(3497db9a14d5a88070bc41ad0ff46cf5))':
     dependencies:
       '@angular/common': 22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)
       '@ionic/angular': 9.0.6(69f74dfb54be11360191aaebe86659e4)
-      '@sneat/logging': 0.27.29(5dbb86da5d0b34bdcf58afe98723fbbc)
+      '@sneat/logging': 0.27.30(3497db9a14d5a88070bc41ad0ff46cf5)
       tslib: 2.8.1
 
-  '@sneat/wizard@0.27.29(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))':
+  '@sneat/wizard@0.27.30(@angular/common@22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))':
     dependencies:
       '@angular/common': 22.2.1(@angular/core@22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2))(rxjs@7.8.2)
       '@angular/core': 22.2.1(@angular/compiler@22.2.1)(rxjs@7.8.2)

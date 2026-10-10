@@ -5,7 +5,7 @@ go 1.27.0
 require (
 	github.com/dal-go/dalgo v0.93.0
 	github.com/dal-go/record v0.1.4
-	github.com/sneat-co/sneat-core-modules v0.94.0
+	github.com/sneat-co/sneat-core-modules v0.97.0
 	github.com/sneat-co/sneat-go-core v0.71.3
 	github.com/strongo/logus v0.4.6
 	github.com/strongo/random v0.0.3
