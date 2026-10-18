@@ -5,6 +5,8 @@ import (
 	"testing"
 
 	"github.com/sneat-co/remindius/backend/dbo4remindius"
+	"github.com/sneat-co/sneat-go-core/coretypes"
+	"github.com/sneat-co/sneat-go-core/models/dbmodels"
 )
 
 func TestBuildNudge(t *testing.T) {
@@ -42,5 +44,34 @@ func TestBuildNudge_TerminalHasNoActions(t *testing.T) {
 	}
 	if n := BuildNudge("r1", r); len(n.Actions) != 0 {
 		t.Errorf("terminal reminder should have no actions, got %d", len(n.Actions))
+	}
+}
+
+func TestBuildNudge_DueDateAndNilDue(t *testing.T) {
+	r1 := &dbo4remindius.ReminderDbo{
+		ReminderBase: dbo4remindius.ReminderBase{
+			Title:  "With due date",
+			Status: dbo4remindius.StatusActive,
+			Due:    &dbo4remindius.DueSpec{Date: "2026-12-31"},
+		},
+		WithSpaceIDs: dbmodels.WithSingleSpaceID(coretypes.SpaceID("sp1")),
+	}
+	n1 := BuildNudge("r1", r1)
+	if !strings.Contains(n1.Text, "due 2026-12-31") {
+		t.Errorf("expected due date in text, got: %s", n1.Text)
+	}
+	if !strings.Contains(n1.Actions[0].CallbackData, "space=sp1") {
+		t.Errorf("expected space=sp1 in callback data, got: %s", n1.Actions[0].CallbackData)
+	}
+
+	r2 := &dbo4remindius.ReminderDbo{
+		ReminderBase: dbo4remindius.ReminderBase{
+			Title:  "No deadline",
+			Status: dbo4remindius.StatusActive,
+		},
+	}
+	n2 := BuildNudge("r2", r2)
+	if strings.Contains(n2.Text, "due") {
+		t.Errorf("unexpected due in text: %s", n2.Text)
 	}
 }

@@ -5,10 +5,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/sneat-co/sneat-go-core/sneatcoretesting"
 	"github.com/dal-go/dalgo/dal"
 	"github.com/sneat-co/remindius/backend/dbo4remindius"
 	"github.com/sneat-co/sneat-go-core/coretypes"
+	"github.com/sneat-co/sneat-go-core/sneatcoretesting"
 )
 
 func TestExpireReminderRecord(t *testing.T) {
@@ -58,5 +58,11 @@ func TestExpireReminderRecord(t *testing.T) {
 	}
 	if changed {
 		t.Error("completed reminder should NOT change")
+	}
+
+	// non-existent record → error
+	_, err = ExpireReminderRecord(ctx, db, NewReminderEntry("spaceA", "non-existent"), "sys", now)
+	if err == nil {
+		t.Error("expected error for non-existent reminder")
 	}
 }

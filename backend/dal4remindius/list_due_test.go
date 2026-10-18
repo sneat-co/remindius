@@ -2,6 +2,7 @@ package dal4remindius
 
 import (
 	"context"
+	"errors"
 	"testing"
 	"time"
 
@@ -85,5 +86,68 @@ func seedWithSpaceIDs(t *testing.T, ctx context.Context, db dal.DB, spaceID core
 		return tx.Set(ctx, record.NewRecordWithData(key, dbo))
 	}); err != nil {
 		t.Fatalf("seed %s: %v", id, err)
+	}
+}
+
+func TestSpaceIDFromReminderKey(t *testing.T) {
+	if got := spaceIDFromReminderKey(nil); got != "" {
+		t.Errorf("expected empty spaceID for nil key, got %q", got)
+	}
+	rootKey := record.NewKeyWithID("collection", "id")
+	if got := spaceIDFromReminderKey(rootKey); got != "" {
+		t.Errorf("expected empty spaceID for root key, got %q", got)
+	}
+	childKey := record.NewKeyWithParentAndID(rootKey, "sub", "id2")
+	if got := spaceIDFromReminderKey(childKey); got != "" {
+		t.Errorf("expected empty spaceID for 2-level key, got %q", got)
+	}
+	validKey := NewReminderKey("myspace1", "r1")
+	if got := spaceIDFromReminderKey(validKey); got != "myspace1" {
+		t.Errorf("expected 'myspace1', got %q", got)
+	}
+}
+
+type mockReadSession struct {
+	dal.ReadSession
+	err     error
+	records []record.Record
+}
+
+func (m mockReadSession) ExecuteQueryToRecordsReader(_ context.Context, _ dal.Query) (dal.RecordsReader, error) {
+	if m.err != nil {
+		return nil, m.err
+	}
+	return dal.NewRecordsReader(m.records), nil
+}
+
+func TestListDueReminderRefs_EdgeCases(t *testing.T) {
+	ctx := context.Background()
+
+	// 1. Query error
+	mockErr := errors.New("query error")
+	sessErr := mockReadSession{err: mockErr}
+	_, err := ListDueReminderRefs(ctx, sessErr, time.Now(), 10)
+	if !errors.Is(err, mockErr) {
+		t.Errorf("expected mockErr, got %v", err)
+	}
+
+	// 2. Non-ReminderDbo record and key without parent space
+	sessRecords := mockReadSession{
+		records: []record.Record{
+			record.NewRecordWithData(record.NewKeyWithID("reminders", "not-dbo"), "just-a-string"),
+			record.NewRecordWithData(record.NewKeyWithID("reminders", "no-parent"), &dbo4remindius.ReminderDbo{
+				ReminderBase: dbo4remindius.ReminderBase{
+					Status: dbo4remindius.StatusActive,
+					Due:    &dbo4remindius.DueSpec{Date: "2020-01-01"},
+				},
+			}),
+		},
+	}
+	refs, err := ListDueReminderRefs(ctx, sessRecords, time.Now(), 10)
+	if err != nil {
+		t.Fatalf("unexpected error: %v", err)
+	}
+	if len(refs) != 0 {
+		t.Errorf("expected 0 refs, got %d", len(refs))
 	}
 }
