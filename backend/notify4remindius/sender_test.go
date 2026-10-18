@@ -3,6 +3,7 @@ package notify4remindius
 import (
 	"context"
 	"errors"
+	"strings"
 	"testing"
 )
 
@@ -121,5 +122,55 @@ func TestChannelPolicy_EnabledChannels(t *testing.T) {
 		if c == ChannelEmail {
 			t.Errorf("email should be disabled, got %v", got)
 		}
+	}
+}
+
+func TestUnwiredSender(t *testing.T) {
+	u := unwiredSender{}
+	if err := u.SendTelegram(context.Background(), Target{}, Nudge{}); !errors.Is(err, errUnwired) {
+		t.Errorf("expected errUnwired, got %v", err)
+	}
+	if err := u.SendEmail(context.Background(), "a@b.c", Nudge{}); !errors.Is(err, errUnwired) {
+		t.Errorf("expected errUnwired, got %v", err)
+	}
+}
+
+func TestSetSender_NilPanics(t *testing.T) {
+	defer func() {
+		if r := recover(); r == nil {
+			t.Errorf("expected panic on nil sender")
+		}
+	}()
+	SetSender(nil)
+}
+
+func TestSender(t *testing.T) {
+	cap := withSender(t)
+	if Sender() != cap {
+		t.Errorf("expected Sender() to return cap")
+	}
+}
+
+func TestRecipient_Has(t *testing.T) {
+	r := Recipient{}
+	if r.Has("unknown-channel") {
+		t.Errorf("expected false for unknown channel")
+	}
+}
+
+func TestDeliver_AllAttemptedFail(t *testing.T) {
+	cap := withSender(t)
+	cap.failTelegram = true
+	policy := DefaultChannelPolicy().SetEnabled(ChannelEmail, false).SetEnabled(ChannelInApp, false)
+	_, err := Deliver(context.Background(), policy, linked(), Nudge{})
+	if err == nil || err.Error() != "telegram down" {
+		t.Errorf("expected 'telegram down' error, got %v", err)
+	}
+}
+
+func TestSendVia_UnknownChannel(t *testing.T) {
+	err := sendVia(context.Background(), "unknown", Recipient{}, Nudge{})
+	if err == nil || !strings.Contains(err.Error(), "unknown channel") {
+		t.Errorf("expected unknown channel error, got %v", err)
 	}
 }

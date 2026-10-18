@@ -20,6 +20,8 @@ import (
 	"github.com/strongo/strongoapp/with"
 )
 
+var randomID = random.ID
+
 // CreateReminder creates a new reminder/responsibility in the request's space.
 // Space membership and the transaction are enforced by dal4spaceus.CreateSpaceItem.
 func CreateReminder(ctx facade.ContextWithUser, request dto4remindius.CreateReminderRequest) (response dto4remindius.CreateReminderResponse, err error) {
@@ -36,7 +38,7 @@ func CreateReminder(ctx facade.ContextWithUser, request dto4remindius.CreateRemi
 			// Generate a reminder ID unique within the space.
 			var reminderID string
 			for attempt := 0; ; attempt++ {
-				reminderID = random.ID(12)
+				reminderID = randomID(12)
 				if _, found := params.SpaceModuleEntry.Data.Reminders[reminderID]; !found {
 					break
 				}
