@@ -4,16 +4,16 @@ packages:
 overrides:
   '@angular/platform-server': 22.2.3
   '@angular/platform-browser-dynamic': 22.2.3
-  '@sneat/api-firebase-auth': 0.27.41
-  '@sneat/api-public': 0.27.41
-  '@sneat/app-auth': 0.27.41
-  '@sneat/app-ionic': 0.27.41
-  '@sneat/app-public': 0.27.41
-  '@sneat/core-public': 0.27.41
+  '@sneat/api-firebase-auth': 0.27.43
+  '@sneat/api-public': 0.27.43
+  '@sneat/app-auth': 0.27.43
+  '@sneat/app-ionic': 0.27.43
+  '@sneat/app-public': 0.27.43
+  '@sneat/core-public': 0.27.43
   '@sneat/extension-calendarius-internal': 0.27.2
   '@sneat/extension-calendarius-shared': 0.27.2
-  '@sneat/space-nav-ionic': 0.27.41
-  '@sneat/space-nav-router': 0.27.41
+  '@sneat/space-nav-ionic': 0.27.43
+  '@sneat/space-nav-router': 0.27.43
   # Collapse the duplicate @angular/core that @angular/fire@20 introduces
   # (platform-browser-dynamic@20 -> compiler@20), which breaks nx build with
   # TS2345. Note: @angular/fire removed at 0.27 per sneat-libs migration.
@@ -37,23 +37,23 @@ overrides:
   '@angular/router': 22.2.3
   '@ionic/angular': '9.0.9'
   '@ionic/core': '9.0.9'
-  '@sneat/api': 0.27.41
-  '@sneat/app': 0.27.41
-  '@sneat/auth-core': 0.27.41
-  '@sneat/auth-models': 0.27.41
-  '@sneat/auth-ui': 0.27.41
-  '@sneat/components': 0.27.41
-  '@sneat/core': 0.27.41
-  '@sneat/data': 0.27.41
-  '@sneat/datagrid': 0.27.41
-  '@sneat/dto': 0.27.41
-  '@sneat/grid': 0.27.41
-  '@sneat/logging': 0.27.41
-  '@sneat/space-components': 0.27.41
-  '@sneat/space-models': 0.27.41
-  '@sneat/space-services': 0.27.41
-  '@sneat/ui': 0.27.41
-  '@sneat/wizard': 0.27.41
+  '@sneat/api': 0.27.43
+  '@sneat/app': 0.27.43
+  '@sneat/auth-core': 0.27.43
+  '@sneat/auth-models': 0.27.43
+  '@sneat/auth-ui': 0.27.43
+  '@sneat/components': 0.27.43
+  '@sneat/core': 0.27.43
+  '@sneat/data': 0.27.43
+  '@sneat/datagrid': 0.27.43
+  '@sneat/dto': 0.27.43
+  '@sneat/grid': 0.27.43
+  '@sneat/logging': 0.27.43
+  '@sneat/space-components': 0.27.43
+  '@sneat/space-models': 0.27.43
+  '@sneat/space-services': 0.27.43
+  '@sneat/ui': 0.27.43
+  '@sneat/wizard': 0.27.43
   '@sneat/extension-contactus-contract': '^0.12.2'
   '@sneat/extension-calendarius-contract': 0.27.8
 allowBuilds:
