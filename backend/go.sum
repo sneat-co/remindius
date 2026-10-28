@@ -24,6 +24,8 @@ github.com/sneat-co/sneat-core-modules v0.104.1 h1:6vIfcw21fpGsFpPAM9lw/wXY/0aY4
 github.com/sneat-co/sneat-core-modules v0.104.1/go.mod h1:bcv2XebIAAQkGOSxv8Y1F2h0ipwN1g3ndn+lF0WOBOs=
 github.com/sneat-co/sneat-core-modules v0.104.2 h1:TC4mTz9TleRY891gCWR5LdaML5SVF5PXcw831fYv+EQ=
 github.com/sneat-co/sneat-core-modules v0.104.2/go.mod h1:612es6+ERV7DLs4w+QjMMlezGXIdLTDY9iOrmCmLJVQ=
+github.com/sneat-co/sneat-core-modules v0.104.4 h1:5RxWUCwUtNlFAkZihKaJYYs/ii8tW5fH99ThLDd6We4=
+github.com/sneat-co/sneat-core-modules v0.104.4/go.mod h1:0ZQv1sUHFCyW2ykmZYDmAQ5D3Ervt7/8m68SaLgmQQQ=
 github.com/sneat-co/sneat-ext-contracts/contactus v0.12.12 h1:NdMmVsNo3HZ8aYTHgFZhZlD1aYE7LgglrzzFTa8942M=
 github.com/sneat-co/sneat-ext-contracts/contactus v0.12.12/go.mod h1:Wz8hTMTrB06/TseQvlplzSS95rIH7Q44uOyQ+VCY6wA=
 github.com/sneat-co/sneat-go-core v0.71.8 h1:k7rPqFXgp/qAwc7RAT6UnrWfJpFaTTHoKX0hmUTEPpc=
@@ -32,10 +34,14 @@ github.com/sneat-co/sneat-go-core v0.71.11 h1:Ome3j5RRnDzDnwa27n7mrXwUU/r34X5kWm
 github.com/sneat-co/sneat-go-core v0.71.11/go.mod h1:MfnTpnJVNevirapd6qLFVOGkyDOYh14nwW48qHooiy0=
 github.com/sneat-co/sneat-go-core v0.72.0 h1:vqZhM5d4xFTEylxS/bUCwBksM08IrcdXyc1XFNGTnqY=
 github.com/sneat-co/sneat-go-core v0.72.0/go.mod h1:88+0btU9/1LxkheqKPSYrq4Pr1qXDXLjivbaytNgFM4=
+github.com/sneat-co/sneat-go-core v0.72.2 h1:0T4YenQybj0KtB7aIDN9jak4+5Wo69VAAH2Qezo8UDo=
+github.com/sneat-co/sneat-go-core v0.72.2/go.mod h1:jrmhT0s23CtEYd2+054X/O9YNUzQMnFOHO5kQHZUbxs=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
 github.com/strongo/analytics v0.2.10 h1:VX7QkQvPX+sI3x+5wPTbH3wotlizZopqmVK95KqxFtM=
 github.com/strongo/analytics v0.2.10/go.mod h1:o9czh6b7MoBhoQe7DSd5Mr1t8Ndfjc7NSZDMtkXFedw=
+github.com/strongo/analytics v0.2.12 h1:T+g84q9jRhAFBP9MAHd4fYmKVvJAi8DqInGZYEyLlvI=
+github.com/strongo/analytics v0.2.12/go.mod h1:WRQ+hUgzABvqmlg5dPdFECcrtWziXTQg9ww5yLP7KEg=
 github.com/strongo/decimal v0.1.2 h1:/LHdX9zJTUPpEM2cuQhnwCWNWLCUwG0BJMyOetpryY8=
 github.com/strongo/decimal v0.1.2/go.mod h1:uKFgetJbR2uT026stdbK54ELXTH9h0vZOPPOp7DAODk=
 github.com/strongo/delaying v0.2.9 h1:CtzeEfyAy7lxArpHxT25hxpnAOrpG9P8mVpupCTQwjk=
