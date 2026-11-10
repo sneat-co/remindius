@@ -1,0 +1,8 @@
+# Remindius
+
+Remindius is building shared reminders and responsibilities for real life on the Sneat platform.
+
+- Product overview: https://remindius.app/
+- Tech stack: https://remindius.app/about/tech-stack/
+- Privacy: https://remindius.app/en/privacy/
+- Source: https://github.com/sneat-co/remindius
