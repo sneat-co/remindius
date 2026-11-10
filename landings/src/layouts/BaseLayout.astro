@@ -14,6 +14,7 @@ interface Props {
   description?: string;
   /** Path-relative OG image, e.g. "/og.png" */
   image?: string;
+  jsonLd?: Record<string, unknown>;
 }
 
 // TODO(copy): set your product's default title/description.
@@ -22,6 +23,7 @@ const {
   description =
     "Never forget what matters. Remindius turns reminders into shared responsibilities — assigned, delegated, followed up and gently confirmed. Shared reminders for families, friends, teams and businesses, built on the Sneat platform.",
   image = "/og.png",
+  jsonLd,
 } = Astro.props;
 
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -61,6 +63,7 @@ const siteName = "Remindius";
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={imageUrl} />
+    {jsonLd && <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd).replace(/</g, "\\u003c")} />}
 
     {/* Google Analytics 4 — geo-gated (EU/UK Consent Mode v2). Inert until you
         replace the placeholder in GA_MEASUREMENT_ID above. Drop `privacyHref`

@@ -1,0 +1,68 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+
+const url = "https://remindius.app/about/tech-stack/";
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AboutPage",
+      name: "Remindius tech stack",
+      url,
+      description: "How Remindius uses Astro, Angular, Ionic, Go, DALgo and Cloudflare to build shared reminders on the Sneat platform.",
+      isPartOf: { "@type": "WebSite", name: "Remindius", url: "https://remindius.app/" },
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Remindius", item: "https://remindius.app/" },
+        { "@type": "ListItem", position: 2, name: "Tech stack", item: url },
+      ],
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title="Tech stack | Remindius"
+  description="See how Astro, Angular, Ionic, Go, DALgo and Cloudflare support Remindius as it builds shared reminders and responsibilities on the Sneat platform."
+  jsonLd={jsonLd}
+>
+  <section class="section">
+    <div class="container narrow">
+      <p class="eyebrow">About Remindius</p>
+      <h1>Built for reminders people can share</h1>
+      <p class="lede">A reminder becomes more useful when the right person knows what needs doing and when. Remindius is being built to connect that responsibility with the people, dates and other parts of life already in a Sneat space.</p>
+    </div>
+  </section>
+
+  <section class="section soft" aria-labelledby="experience-heading">
+    <div class="container narrow">
+      <h2 id="experience-heading">The site and the app</h2>
+      <p><a href="https://astro.build/">Astro</a> builds the public pages, including this explanation of the stack. They introduce shared reminders and early access without making someone open the app first.</p>
+      <p>The app uses <a href="https://angular.dev/">Angular</a> and <a href="https://ionicframework.com/">Ionic</a>, with shared Sneat libraries for its interface. Those tools support the move from a personal reminder to something assigned and followed up across devices.</p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="data-heading">
+    <div class="container narrow">
+      <h2 id="data-heading">Connecting the responsibility</h2>
+      <p>Go services use <a href="https://github.com/dal-go/dalgo">DALgo</a> for data access. A shared data layer helps reminders fit the same platform as contacts, calendars and renewals, without copying every relationship into another isolated list.</p>
+      <p>The public landing and app are assembled for deployment on <a href="https://developers.cloudflare.com/workers/static-assets/">Cloudflare Workers static assets</a>. The public pages have their own routes; app routes can load the signed-in experience.</p>
+    </div>
+  </section>
+
+  <section class="section soft" aria-labelledby="more-heading">
+    <div class="container narrow">
+      <h2 id="more-heading">Follow the work</h2>
+      <p>See the <a href="/#shared">shared responsibility idea</a>, explore <a href="https://github.com/sneat-co/remindius">the source on GitHub</a>, or <a href="/#early-access">join early access</a>.</p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .narrow { max-width: 800px; }
+  .lede { font-size: 1.2rem; line-height: 1.7; }
+  h2 { margin-bottom: var(--space-2); }
+  p:last-child { margin-bottom: 0; }
+</style>
