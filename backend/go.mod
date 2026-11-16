@@ -3,13 +3,13 @@ module github.com/sneat-co/remindius/backend
 go 1.27.0
 
 require (
-	github.com/dal-go/dalgo v0.102.1
+	github.com/dal-go/dalgo v0.102.4
 	github.com/dal-go/record v0.1.5
 	github.com/sneat-co/sneat-core-modules v0.104.7
 	github.com/sneat-co/sneat-go-core v0.72.3
-	github.com/strongo/logus v0.4.8
+	github.com/strongo/logus v0.4.9
 	github.com/strongo/random v0.0.3
-	github.com/strongo/strongoapp v0.31.72
+	github.com/strongo/strongoapp v0.31.73
 	github.com/strongo/validation v0.0.17
 )
 
@@ -21,7 +21,7 @@ require (
 	github.com/strongo/analytics v0.2.12 // indirect
 	github.com/strongo/decimal v0.1.2 // indirect
 	github.com/strongo/delaying v0.2.10 // indirect
-	github.com/strongo/slice v0.3.14 // indirect
+	github.com/strongo/slice v0.3.15 // indirect
 	golang.org/x/sys v0.49.0 // indirect
 	golang.org/x/text v0.43.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
