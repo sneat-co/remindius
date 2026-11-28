@@ -3,10 +3,10 @@ module github.com/sneat-co/remindius/backend
 go 1.27.0
 
 require (
-	github.com/dal-go/dalgo v0.102.6
+	github.com/dal-go/dalgo v0.103.1
 	github.com/dal-go/record v0.1.5
-	github.com/sneat-co/sneat-core-modules v0.128.9
-	github.com/sneat-co/sneat-go-core v0.82.0
+	github.com/sneat-co/sneat-core-modules v0.128.14
+	github.com/sneat-co/sneat-go-core v0.84.2
 	github.com/strongo/logus v0.4.9
 	github.com/strongo/random v0.0.3
 	github.com/strongo/strongoapp v0.31.74
