@@ -43,6 +43,11 @@ jobs:
           }
 
           host_or_bot="$(scan 'github\.com/sneat-co/sneat-go(/|"|$)|github\.com/bots-go-framework/|github\.com/strongo/(bots-framework|botsfw)')"
+          # Founder decision 2026-12-01: sneat-core-modules' user record embeds
+          # bots-fw-store data models (botsfwmodels.WithBotUserIDs), so any
+          # extension reading users gets it as an *indirect* module. Allow only
+          # that go.mod line; any direct import or direct requirement still fails.
+          host_or_bot="$(printf '%s\n' "$host_or_bot" | grep -v -E '^backend/go\.mod:[0-9]+:\s+github\.com/bots-go-framework/bots-fw-store v[^ ]+ // indirect$' || true)"
           if [[ -n "$host_or_bot" ]]; then
             printf '%s\n' "$host_or_bot" >&2
             echo 'Remindius backend must not import Sneat-Go or bot frameworks.' >&2
