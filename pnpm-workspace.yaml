@@ -2,8 +2,8 @@ packages:
   - 'apps/*'
   - 'libs/**'
 overrides:
-  '@angular/platform-server': 22.2.6
-  '@angular/platform-browser-dynamic': 22.2.6
+  '@angular/platform-server': 22.3.0
+  '@angular/platform-browser-dynamic': 22.3.0
   '@sneat/api-firebase-auth': 0.27.53
   '@sneat/api-public': 0.27.53
   '@sneat/app-auth': 0.27.53
@@ -17,26 +17,26 @@ overrides:
   # Collapse the duplicate @angular/core that @angular/fire@20 introduces
   # (platform-browser-dynamic@20 -> compiler@20), which breaks nx build with
   # TS2345. Note: @angular/fire removed at 0.27 per sneat-libs migration.
-  '@angular/compiler': 22.2.6
+  '@angular/compiler': 22.3.0
   # Pin BOTH @angular-devkit/core and @angular-devkit/schematics to the
   # @angular/build toolchain minor (22.1.5): @angular/fire@20 used to pull in
   # @schematics/angular@20.3.28 -> @angular-devkit/schematics@20.3.28, a
   # sub-22 duplicate, if only one half of the pair was pinned (legacy note).
-  '@angular-devkit/core': 22.2.7
-  '@angular-devkit/schematics': 22.2.7
+  '@angular-devkit/core': 22.3.0
+  '@angular-devkit/schematics': 22.3.0
   # Collapse duplicate @sneat/*, @angular/*, and @ionic/* copies: transitive
   # packages can peer-depend on older framework releases, so without pinning pnpm keeps
   # both copies and TypeScript reports "X is not assignable to X" for a
   # structurally-identical-but-physically-different type. Worked example:
   # sneat-co/sizeus#28.
-  '@angular/animations': 22.2.6
-  '@angular/common': 22.2.6
-  '@angular/core': 22.2.6
-  '@angular/forms': 22.2.6
-  '@angular/platform-browser': 22.2.6
-  '@angular/router': 22.2.6
-  '@ionic/angular': '9.0.11'
-  '@ionic/core': '9.0.11'
+  '@angular/animations': 22.3.0
+  '@angular/common': 22.3.0
+  '@angular/core': 22.3.0
+  '@angular/forms': 22.3.0
+  '@angular/platform-browser': 22.3.0
+  '@angular/router': 22.3.0
+  '@ionic/angular': '9.0.14'
+  '@ionic/core': '9.0.14'
   '@sneat/api': 0.27.53
   '@sneat/app': 0.27.53
   '@sneat/auth-core': 0.27.53
@@ -55,7 +55,7 @@ overrides:
   '@sneat/ui': 0.27.53
   '@sneat/wizard': 0.27.53
   '@sneat/extension-contactus-contract': '^0.12.2'
-  '@sneat/extension-calendarius-contract': 0.28.0
+  '@sneat/extension-calendarius-contract': 0.29.0
 allowBuilds:
   '@firebase/util': true
   '@parcel/watcher': true
