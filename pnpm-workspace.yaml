@@ -55,7 +55,7 @@ overrides:
   '@sneat/ui': 0.27.53
   '@sneat/wizard': 0.27.53
   '@sneat/extension-contactus-contract': '^0.12.2'
-  '@sneat/extension-calendarius-contract': 0.28.0
+  '@sneat/extension-calendarius-contract': 0.29.0
 allowBuilds:
   '@firebase/util': true
   '@parcel/watcher': true
