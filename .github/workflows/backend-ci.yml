@@ -22,7 +22,7 @@ jobs:
   architecture:
     runs-on: ${{ fromJSON((github.event.repository.private && vars.CI_RUNS_ON) || '"ubuntu-latest"') }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Reject host, bot framework, and sibling implementation imports
         shell: bash
         run: |
